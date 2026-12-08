@@ -4,6 +4,7 @@ import { GithubIcon } from './icons'
 import { SectionHeading } from './section-heading'
 
 const COMPANIES = [
+  'KuantoKusta',
   'github.com/mauriciogirardi',
   'ITSector',
   'Bliss Applications',

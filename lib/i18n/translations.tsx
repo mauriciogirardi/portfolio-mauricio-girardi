@@ -26,14 +26,16 @@ const pt = {
   skipToContent: 'Pular para o conteúdo',
   hero: {
     availability: 'Aberto a oportunidades remotas',
+    role: 'Senior Frontend Developer · React · Next.js · TypeScript · React Native',
+    location: 'Albergaria-a-Velha, Portugal · Remoto na Europa e no Brasil',
     titleLine1: 'Eu crio interfaces',
     titleLine2: 'rápidas, sólidas e escaláveis.',
     intro: (
       <>
         Sou <Highlight>Mauricio Girardi</Highlight>, desenvolvedor front-end sênior. Construo
         interfaces web robustas com <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> e{' '}
-        <Highlight>TypeScript</Highlight> — de design systems a aplicações complexas, com foco em
-        performance, acessibilidade e DX.
+        <Highlight>TypeScript</Highlight> — de um design system bancário com 90+ componentes a um
+        marketplace com milhões de acessos, com foco em performance, SEO e acessibilidade.
       </>
     ),
     ctaPrimary: 'Ver projetos',
@@ -46,6 +48,8 @@ const pt = {
       experienceValue: '7+ anos',
       projectsLabel: 'Componentes de design system',
       projectsValue: '90+',
+      trafficLabel: 'Acessos no marketplace',
+      trafficValue: 'Milhões',
       stackLabel: 'Stack',
       stackValue: 'React / Next.js / TypeScript',
     },
@@ -56,10 +60,11 @@ const pt = {
     paragraph1: (
       <>
         Sou desenvolvedor front-end sênior com mais de 7 anos de experiência construindo interfaces
-        para sistemas bancários, e-commerce de luxo e software de análise usado por organizações
-        governamentais. Trabalho principalmente com <Highlight>React</Highlight>,{' '}
-        <Highlight>Next.js</Highlight> e <Highlight>TypeScript</Highlight>, cobrindo desde a
-        arquitetura de componentes até testes e deploy.
+        para sistemas bancários, e-commerce de luxo, software de análise usado por organizações
+        governamentais e, atualmente, um comparador de preços e marketplace com milhões de acessos.
+        Trabalho principalmente com <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> e{' '}
+        <Highlight>TypeScript</Highlight>, cobrindo desde a arquitetura de componentes até testes e
+        deploy.
       </>
     ),
     paragraph2: (
@@ -74,6 +79,7 @@ const pt = {
       'Arquitetura de aplicações React e Next.js escaláveis e de fácil manutenção',
       'Design system com 90+ componentes, usado por 5 equipas em 5 produtos',
       'Cultura de testes automatizados, CI/CD e code review',
+      'Performance web, SEO técnico e acessibilidade em produtos de grande tráfego',
       'Liderança técnica e mentoria de desenvolvedores pleno/júnior',
     ],
   },
@@ -127,6 +133,13 @@ const pt = {
     repoLabel: 'Código aberto',
     repoTitle: 'Ver repositório no GitHub',
     items: [
+      {
+        title: 'Marketplace e Comparador de Preços',
+        description:
+          'Interfaces orientadas ao utilizador para uma plataforma de comparação de preços e marketplace com milhões de acessos. React e Next.js com estratégias SSR/SSG, foco em performance, SEO técnico, Web Vitals e acessibilidade.',
+        tags: ['React', 'Next.js', 'TypeScript', 'SEO', 'Web Performance'],
+        repoUrl: undefined,
+      },
       {
         title: 'Case Study — Este Portfólio (Open Source)',
         description:
@@ -193,8 +206,8 @@ const pt = {
           'Desenvolvi jogos retrô e soluções interativas para eventos com a Play Machine, incluindo gamificação, cadastro de participantes e distribuição de prêmios. Também mantive sites em WordPress, personalizando interfaces de acordo com a identidade visual de cada cliente.',
       },
       {
-        period: 'Dez 2023 — Set 2024',
-        duration: 'Freelance',
+        period: 'Dez 2023 — Mai 2024',
+        duration: '6 meses · Freelance',
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remoto',
         description:
@@ -214,7 +227,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Florianópolis, SC, Brasil · Remoto',
         description:
-          'Atuei em um software de análise investigativa utilizado por diversas organizações governamentais e outras instituições. Responsável por criar novas funcionalidades a partir de novos designs, apoiar o QA nos testes, revisar código, corrigir bugs e ajudar novos desenvolvedores a se familiarizarem com o código e as funcionalidades do sistema.',
+          'Desenvolvimento frontend de um sistema de análise investigativa para forças de segurança, construído com React. Responsável por um módulo de ponta a ponta — análise, planejamento, design e desenvolvimento — e pela criação da suíte de testes automatizados (unitários e end-to-end), com code review e pair programming.',
       },
       {
         period: 'Mar 2021 — Out 2021',
@@ -222,7 +235,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Remoto',
         description:
-          'Sistema de gestão de frotas focado em linearidade de estoque considerando lead time e vendas em tempo real, melhor composição de frota e monitoramento de veículos com telemetria, câmeras de fadiga e visão computacional. Atuei no desenvolvimento de funcionalidades em vários dos principais produtos da empresa, do código à entrega, sempre com foco em qualidade e performance.',
+          'Desenvolvimento frontend para produtos de rastreamento e gestão de frotas: linearidade de estoque considerando lead time e vendas em tempo real, monitoramento de veículos com telemetria, câmeras de fadiga e visão computacional. Responsável por um módulo do sistema e pela criação de testes automatizados, com code review e pair programming.',
       },
       {
         period: 'Jan 2020 — Jun 2020',
@@ -298,7 +311,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end (Freelance)',
         location: 'Remoto, Portugal',
-        period: 'Dez 2023 — Set 2024',
+        period: 'Dez 2023 — Mai 2024',
         bullets: [
           'Sistemas de eventos e plataforma de ensino com React, Next.js, TypeScript, Tailwind CSS e Vitest; otimizou o carregamento de imagens e vídeos.',
           'Corrigiu bugs e entregou novas funcionalidades com melhorias de UI.',
@@ -319,7 +332,7 @@ const pt = {
         location: 'Remoto',
         period: 'Nov 2021 — Mai 2023',
         bullets: [
-          'Contribuiu para um software de análise investigativa utilizado por agências governamentais.',
+          'Sistema de análise investigativa para forças de segurança em React; responsável por um módulo de ponta a ponta e pela suíte de testes automatizados.',
           'Desenvolveu novas funcionalidades, realizou revisões de código e apoiou testes de QA.',
           'Auxiliou no onboarding de novos desenvolvedores.',
         ],
@@ -329,7 +342,7 @@ const pt = {
         location: 'Remoto',
         period: 'Mar 2021 — Out 2021',
         bullets: [
-          'Trabalhou em plataformas de gestão de frotas e logística com telemetria em tempo real, monitoramento de fadiga e visão computacional.',
+          'Produtos de rastreamento e gestão de frotas com telemetria em tempo real, monitoramento de fadiga e visão computacional; responsável por um módulo e testes automatizados.',
           'Entregou funcionalidades de alta qualidade em múltiplos produtos com foco em performance.',
         ],
       },
@@ -399,14 +412,16 @@ const en: typeof pt = {
   skipToContent: 'Skip to content',
   hero: {
     availability: 'Open to remote opportunities',
+    role: 'Senior Frontend Developer · React · Next.js · TypeScript · React Native',
+    location: 'Albergaria-a-Velha, Portugal · Remote across Europe and Brazil',
     titleLine1: 'I build interfaces',
     titleLine2: 'fast, robust and scalable.',
     intro: (
       <>
         I'm <Highlight>Mauricio Girardi</Highlight>, a senior front-end developer. I build robust
         web interfaces with <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> and{' '}
-        <Highlight>TypeScript</Highlight> — from design systems to complex applications, focused on
-        performance, accessibility and DX.
+        <Highlight>TypeScript</Highlight> — from a 90+ component banking design system to a
+        marketplace with millions of visits, focused on performance, SEO and accessibility.
       </>
     ),
     ctaPrimary: 'View projects',
@@ -419,6 +434,8 @@ const en: typeof pt = {
       experienceValue: '7+ years',
       projectsLabel: 'Design system components',
       projectsValue: '90+',
+      trafficLabel: 'Marketplace visits',
+      trafficValue: 'Millions',
       stackLabel: 'Stack',
       stackValue: 'React / Next.js / TypeScript',
     },
@@ -429,10 +446,11 @@ const en: typeof pt = {
     paragraph1: (
       <>
         I'm a senior front-end developer with more than 7 years of experience building interfaces
-        for banking systems, luxury e-commerce and analysis software used by government
-        organizations. I work mainly with <Highlight>React</Highlight>,{' '}
-        <Highlight>Next.js</Highlight> and <Highlight>TypeScript</Highlight>, covering everything
-        from component architecture to testing and deployment.
+        for banking systems, luxury e-commerce, analysis software used by government organizations
+        and, currently, a price-comparison platform and marketplace with millions of visits. I work
+        mainly with <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> and{' '}
+        <Highlight>TypeScript</Highlight>, covering everything from component architecture to
+        testing and deployment.
       </>
     ),
     paragraph2: (
@@ -447,6 +465,7 @@ const en: typeof pt = {
       'Architecture of scalable, maintainable React and Next.js applications',
       'Design system with 90+ components, used by 5 teams across 5 products',
       'Culture of automated testing, CI/CD and code review',
+      'Web performance, technical SEO and accessibility on high-traffic products',
       'Technical leadership and mentoring of mid-level/junior developers',
     ],
   },
@@ -486,6 +505,13 @@ const en: typeof pt = {
     repoLabel: 'Open source',
     repoTitle: 'View repository on GitHub',
     items: [
+      {
+        title: 'Marketplace & Price-Comparison Platform',
+        description:
+          'User-facing interfaces for a price-comparison platform and marketplace with millions of visits. React and Next.js with SSR/SSG strategies, focused on performance, technical SEO, Web Vitals and accessibility.',
+        tags: ['React', 'Next.js', 'TypeScript', 'SEO', 'Web Performance'],
+        repoUrl: undefined,
+      },
       {
         title: 'Case Study — This Portfolio (Open Source)',
         description:
@@ -552,8 +578,8 @@ const en: typeof pt = {
           "I built retro games and interactive event solutions with Play Machine, including gamification, participant registration and prize distribution. I also maintained WordPress sites, customizing interfaces to match each client's visual identity.",
       },
       {
-        period: 'Dec 2023 — Sep 2024',
-        duration: 'Freelance',
+        period: 'Dec 2023 — May 2024',
+        duration: '6 months · Freelance',
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remote',
         description:
@@ -573,7 +599,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Florianópolis, SC, Brazil · Remote',
         description:
-          "I worked on investigative analysis software used by several government organizations and other institutions. Responsible for building new features from new designs, supporting QA testing, reviewing code, fixing bugs and helping new developers get familiar with the codebase and the system's features.",
+          'Frontend development of an investigative analysis system for law-enforcement use, built with React. Owned a system module end to end — analysis, planning, design and development — and created the automated test suite (unit and end-to-end), with code review and pair programming.',
       },
       {
         period: 'Mar 2021 — Oct 2021',
@@ -581,7 +607,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Remote',
         description:
-          "Fleet management system focused on inventory linearity considering lead time and real-time sales, better fleet composition and vehicle monitoring with telemetry, fatigue cameras and computer vision. I worked on feature development across several of the company's core products, from code to delivery, always focused on quality and performance.",
+          'Frontend development for vehicle-tracking and fleet management products: inventory linearity considering lead time and real-time sales, vehicle monitoring with telemetry, fatigue cameras and computer vision. Owned a system module and created automated tests, with code review and pair programming.',
       },
       {
         period: 'Jan 2020 — Jun 2020',
@@ -657,7 +683,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer (Freelance)',
         location: 'Remote, Portugal',
-        period: 'Dec 2023 — Sep 2024',
+        period: 'Dec 2023 — May 2024',
         bullets: [
           'Event systems and e-learning platform with React, Next.js, TypeScript, Tailwind CSS and Vitest; optimized image and video loading.',
           'Fixed bugs and delivered new features with UI improvements.',
@@ -678,7 +704,7 @@ const en: typeof pt = {
         location: 'Remote',
         period: 'Nov 2021 — May 2023',
         bullets: [
-          'Contributed to investigative analysis software used by government agencies.',
+          'Investigative analysis system for law-enforcement use in React; owned a module end to end and created the automated test suite.',
           'Developed new features, performed code reviews and supported QA testing.',
           'Helped onboard new developers.',
         ],
@@ -688,7 +714,7 @@ const en: typeof pt = {
         location: 'Remote',
         period: 'Mar 2021 — Oct 2021',
         bullets: [
-          'Worked on fleet and logistics management platforms with real-time telemetry, fatigue monitoring and computer vision.',
+          'Vehicle-tracking and fleet management products with real-time telemetry, fatigue monitoring and computer vision; owned a module and created automated tests.',
           'Delivered high-quality features across multiple products with a focus on performance.',
         ],
       },

@@ -31,6 +31,13 @@ export const metadata: Metadata = {
     'Next.js',
     'TypeScript',
     'Design System',
+    'Senior Frontend Developer',
+    'React Native',
+    'Web Performance',
+    'SEO',
+    'Accessibility',
+    'Portugal',
+    'Remote',
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -60,6 +67,32 @@ export const metadata: Metadata = {
   },
 }
 
+const PERSON_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: SITE_NAME,
+  jobTitle: 'Senior Frontend Developer',
+  url: SITE_URL,
+  email: 'devmauriciogirardi@gmail.com',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Albergaria-a-Velha',
+    addressRegion: 'Aveiro',
+    addressCountry: 'PT',
+  },
+  sameAs: ['https://www.linkedin.com/in/mauricio-girardi/', 'https://github.com/mauriciogirardi'],
+  knowsAbout: [
+    'React',
+    'Next.js',
+    'TypeScript',
+    'React Native',
+    'Design Systems',
+    'Web Performance',
+    'SEO',
+    'Accessibility',
+  ],
+}
+
 const THEME_INIT_SCRIPT = `(function(){try{var m=document.cookie.match(/(?:^|; )theme=([^;]*)/);var t=m?decodeURIComponent(m[1]):null;if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`
 
 export default async function RootLayout({ children }: LayoutProps<'/'>) {
@@ -75,6 +108,7 @@ export default async function RootLayout({ children }: LayoutProps<'/'>) {
       <head>
         {/* biome-ignore lint/security/noDangerouslySetInnerHtml: inline script must run synchronously before first paint to set the theme and avoid a flash */}
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
+        <script type="application/ld+json">{JSON.stringify(PERSON_JSON_LD)}</script>
       </head>
       <body
         className="min-h-full flex flex-col bg-background text-foreground"

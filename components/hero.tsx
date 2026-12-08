@@ -22,6 +22,11 @@ export function Hero({ t }: { t: Translations['hero'] }) {
           <span className="text-gradient">{t.titleLine2}</span>
         </h1>
 
+        <div>
+          <p className="font-mono text-sm text-primary">{t.role}</p>
+          <p className="mt-1 font-mono text-xs text-muted-foreground">{t.location}</p>
+        </div>
+
         <p className="max-w-2xl text-lg leading-8 text-muted-foreground">{t.intro}</p>
 
         <div className="flex flex-wrap items-center gap-4">
@@ -68,7 +73,7 @@ export function Hero({ t }: { t: Translations['hero'] }) {
           </div>
         </div>
 
-        <dl className="mt-6 grid max-w-xl grid-cols-1 md:grid-cols-3 gap-6 border-t border-border pt-6">
+        <dl className="mt-6 grid max-w-3xl grid-cols-2 md:grid-cols-4 gap-6 border-t border-border pt-6">
           <div>
             <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
               {t.stats.experienceLabel}
@@ -80,6 +85,12 @@ export function Hero({ t }: { t: Translations['hero'] }) {
               {t.stats.projectsLabel}
             </dt>
             <dd className="mt-1 text-2xl font-semibold">{t.stats.projectsValue}</dd>
+          </div>
+          <div>
+            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
+              {t.stats.trafficLabel}
+            </dt>
+            <dd className="mt-1 text-2xl font-semibold">{t.stats.trafficValue}</dd>
           </div>
           <div>
             <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
