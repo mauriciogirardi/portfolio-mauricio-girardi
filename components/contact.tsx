@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, Phone } from 'lucide-react'
+import { ArrowUpRight, Mail } from 'lucide-react'
 import type { Translations } from '@/lib/i18n/translations'
 import { GithubIcon, LinkedinIcon } from './icons'
 import { SectionHeading } from './section-heading'
@@ -8,11 +8,6 @@ const CHANNELS = [
     icon: Mail,
     value: 'devmauriciogirardi@gmail.com',
     href: 'mailto:devmauriciogirardi@gmail.com',
-  },
-  {
-    icon: Phone,
-    value: '+351 910 789 181',
-    href: 'tel:+351910789181',
   },
   {
     icon: LinkedinIcon,
@@ -28,9 +23,9 @@ const CHANNELS = [
 
 export function Contact({ t }: { t: Translations['contact'] }) {
   return (
-    <section id="contato" className="relative py-28">
+    <section id="contacto" className="relative py-28">
       <div className="mx-auto max-w-5xl px-6">
-        <SectionHeading index="05" label={t.headingLabel} title={t.headingTitle} />
+        <SectionHeading index="06" label={t.headingLabel} title={t.headingTitle} />
 
         <div className="glass relative overflow-hidden rounded-3xl p-4 sm:p-14">
           <div
@@ -51,7 +46,7 @@ export function Contact({ t }: { t: Translations['contact'] }) {
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
             </a>
 
-            <div className="mt-10 grid gap-4 border-t border-border pt-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-10 grid gap-4 border-t border-border pt-8 sm:grid-cols-2 lg:grid-cols-3">
               {CHANNELS.map(({ icon: Icon, value, href }, index) => (
                 <a
                   key={href}

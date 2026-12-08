@@ -1,4 +1,4 @@
-import { ArrowLeftIcon, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowLeftIcon, Mail, MapPin } from 'lucide-react'
 import Link from 'next/link'
 import { GithubIcon, LinkedinIcon } from '@/components/icons'
 import { LanguageToggle } from '@/components/language-toggle'
@@ -56,13 +56,6 @@ export function CvContent({ t, language }: { t: Translations; language: Language
               devmauriciogirardi@gmail.com
             </a>
             <a
-              href="tel:+351910789181"
-              className="flex items-center gap-1.5 transition-colors hover:text-foreground"
-            >
-              <Phone className="h-3.5 w-3.5" />
-              +351 910 789 181
-            </a>
-            <a
               href="https://www.linkedin.com/in/mauricio-girardi/"
               target="_blank"
               rel="noopener noreferrer"
@@ -111,15 +104,6 @@ export function CvContent({ t, language }: { t: Translations; language: Language
               </div>
             ))}
           </div>
-        </section>
-
-        <section className="mb-10">
-          <CvHeading>{t.cv.sections.education}</CvHeading>
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-            <h3 className="font-semibold">{t.cv.education.degree}</h3>
-            <span className="font-mono text-xs text-muted-foreground">{t.cv.education.period}</span>
-          </div>
-          <p className="text-sm text-muted-foreground">{t.cv.education.institution}</p>
         </section>
 
         <section className="mb-10">

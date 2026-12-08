@@ -13,7 +13,8 @@ const pt = {
       { href: '#stack', label: 'Stack' },
       { href: '#projetos', label: 'Projetos' },
       { href: '#experiencia', label: 'Experiência' },
-      { href: '#contato', label: 'Contato' },
+      { href: '#recomendacoes', label: 'Recomendações' },
+      { href: '#contacto', label: 'Contacto' },
       { href: '/cv', label: 'CV' },
     ],
     cta: 'Vamos conversar',
@@ -23,7 +24,7 @@ const pt = {
   },
   themeToggle: 'Alternar tema claro e escuro',
   languageToggle: 'Alternar idioma',
-  skipToContent: 'Pular para o conteúdo',
+  skipToContent: 'Saltar para o conteúdo',
   hero: {
     availability: 'Aberto a oportunidades remotas',
     role: 'Senior Frontend Developer · React · Next.js · TypeScript · React Native',
@@ -32,7 +33,7 @@ const pt = {
     titleLine2: 'rápidas, sólidas e escaláveis.',
     intro: (
       <>
-        Sou <Highlight>Mauricio Girardi</Highlight>, desenvolvedor front-end sênior. Construo
+        Sou <Highlight>Mauricio Girardi</Highlight>, desenvolvedor front-end sénior. Construo
         interfaces web robustas com <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> e{' '}
         <Highlight>TypeScript</Highlight> — de um design system bancário com 90+ componentes a um
         marketplace com milhões de acessos, com foco em performance, SEO e acessibilidade.
@@ -59,7 +60,7 @@ const pt = {
     headingTitle: 'Sobre mim',
     paragraph1: (
       <>
-        Sou desenvolvedor front-end sênior com mais de 7 anos de experiência construindo interfaces
+        Sou desenvolvedor front-end sénior com mais de 7 anos de experiência construindo interfaces
         para sistemas bancários, e-commerce de luxo, software de análise usado por organizações
         governamentais e, atualmente, um comparador de preços e marketplace com milhões de acessos.
         Trabalho principalmente com <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> e{' '}
@@ -72,7 +73,7 @@ const pt = {
         Recentemente liderei tecnicamente o front-end de um sistema bancário na ITSector, onde fui
         responsável por um design system com mais de 90 componentes, usado por 5 equipas em 5
         produtos, além de trabalhos com micro-frontends e React Native. Gosto de código limpo,
-        acessibilidade e decisões orientadas por dados e experiência do usuário.
+        acessibilidade e decisões orientadas por dados e experiência do utilizador.
       </>
     ),
     highlights: [
@@ -135,6 +136,7 @@ const pt = {
     items: [
       {
         title: 'Marketplace e Comparador de Preços',
+        metric: 'Milhões de acessos',
         description:
           'Interfaces orientadas ao utilizador para uma plataforma de comparação de preços e marketplace com milhões de acessos. React e Next.js com estratégias SSR/SSG, foco em performance, SEO técnico, Web Vitals e acessibilidade.',
         tags: ['React', 'Next.js', 'TypeScript', 'SEO', 'Web Performance'],
@@ -142,13 +144,15 @@ const pt = {
       },
       {
         title: 'Case Study — Este Portfólio (Open Source)',
+        metric: '~187KB → ~176KB de JS',
         description:
-          'Reescrevi a resolução de idioma para rodar no servidor (React Server Components) em vez de Context no cliente, reduzindo o JS enviado na home de ~187KB para ~176KB (gzip, medido com next build). Também adicionei suíte de testes com Vitest/Testing Library, pipeline de CI no GitHub Actions (lint, typecheck, testes e build) e ajustes de acessibilidade (skip link, aria-expanded no menu mobile, navegação por teclado).',
+          'Reescrevi a resolução de idioma para rodar no servidor (React Server Components) em vez de Context no cliente, reduzindo o JS enviado na home de ~187KB para ~176KB (gzip, medido com next build). Também adicionei suite de testes com Vitest/Testing Library, pipeline de CI no GitHub Actions (lint, typecheck, testes e build) e ajustes de acessibilidade (skip link, aria-expanded no menu mobile, navegação por teclado).',
         tags: ['Next.js', 'React Server Components', 'Vitest', 'CI/CD', 'Acessibilidade'],
         repoUrl: 'https://github.com/mauriciogirardi/portfolio-mauricio-girardi',
       },
       {
         title: 'Design System — Sistema Bancário',
+        metric: '90+ componentes · 5 equipas · 5 produtos',
         description:
           'Criação e evolução do design system de uma aplicação bancária: mais de 90 componentes usados por 5 equipas em 5 produtos, com consistência visual e escalabilidade. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados.',
         tags: ['React', 'Next.js', 'TypeScript', 'Design System'],
@@ -156,6 +160,7 @@ const pt = {
       },
       {
         title: 'E-commerce de Luxo',
+        metric: 'Equipa de 12 pessoas',
         description:
           'Numa equipa de 12 pessoas, novas funcionalidades a partir do design, testes unitários, code review e correção de bugs para uma plataforma de e-commerce de alto padrão.',
         tags: ['React', 'Testes Unitários', 'Code Review', 'QA'],
@@ -163,6 +168,7 @@ const pt = {
       },
       {
         title: 'Software de Análise Investigativa',
+        metric: 'Testes unitários e end-to-end',
         description:
           'Novas funcionalidades para um software utilizado por organizações governamentais, com foco em qualidade, code review e mentoria de novos desenvolvedores no time.',
         tags: ['React', 'Code Review', 'Mentoria'],
@@ -170,6 +176,7 @@ const pt = {
       },
       {
         title: 'Sistema de Gestão de Frotas',
+        metric: 'Telemetria em tempo real',
         description:
           'Funcionalidades para monitoramento de frota em tempo real, telemetria e visão computacional, com foco em qualidade e performance.',
         tags: ['React', 'Real-time', 'Performance'],
@@ -247,14 +254,45 @@ const pt = {
       },
     ],
   },
+  testimonials: {
+    headingLabel: 'Recomendações',
+    headingTitle: 'O que dizem sobre o meu trabalho',
+    sourceLabel: 'Recomendação no LinkedIn',
+    items: [
+      {
+        quote:
+          'Recomendo-o sem hesitação pelas suas capacidades técnicas, atitude exemplar e compromisso inabalável com os nossos projetos e equipa. A sua proficiência em desenvolvimento web front-end, especificamente com React, foi decisiva para o sucesso do projeto.',
+        name: 'Diogo Gonçalves da Cunha',
+        role: 'CTO na Bliss Applications (atualmente Associate Partner na Deloitte)',
+      },
+      {
+        quote:
+          'O conhecimento sólido do Mauricio em React, JavaScript e CSS merece destaque. O seu compromisso em entregar código da mais alta qualidade diz muito sobre a sua dedicação. Um virtuoso na resolução de problemas, vai além do esperado.',
+        name: 'Vinicius Rodrigues Wovst',
+        role: 'CTO & Co-Founder na Cadex · foi meu gestor direto',
+      },
+      {
+        quote:
+          'O Mauricio tem um conhecimento da área de front-end excelente, principalmente em React, e trabalhar com ele foi uma grande experiência. Sempre disposto a ajudar os colegas, cumpria os prazos e contribuiu significativamente para o projeto.',
+        name: 'Lucas Massignani Coelho da Silva',
+        role: 'Software Engineer · trabalhou na mesma equipa',
+      },
+      {
+        quote:
+          'O Maurício é um profissional bastante esforçado e focado nos seus resultados. Busca periodicamente conhecimento para aprimorar as suas habilidades e evolui muito rápido a partir dos desafios propostos.',
+        name: 'Ícaro Burtet Moura',
+        role: 'Especialista em RevOps · foi meu gestor direto',
+      },
+    ],
+  },
   contact: {
     headingLabel: 'Próximo passo',
     headingTitle: 'Vamos construir algo juntos?',
     heading2: 'Aberto a oportunidades remotas na Europa e no Brasil e a consultorias técnicas.',
     paragraph:
-      'Baseado em Albergaria-a-Velha, Aveiro, Portugal. Me chame diretamente por e-mail ou pelas redes abaixo — normalmente respondo em até 1 dia útil.',
+      'Baseado em Albergaria-a-Velha, Aveiro, Portugal. Fala comigo diretamente por e-mail ou pelas redes abaixo — normalmente respondo em até 1 dia útil.',
     cta: 'Enviar um e-mail',
-    channelLabels: ['E-mail', 'Telefone', 'LinkedIn', 'GitHub'],
+    channelLabels: ['E-mail', 'LinkedIn', 'GitHub'],
   },
   footer: {
     rights: 'Todos os direitos reservados.',
@@ -262,18 +300,17 @@ const pt = {
   },
   cv: {
     backToPortfolio: 'Voltar ao portfólio',
-    printButton: 'Baixar / Imprimir PDF',
-    role: 'Desenvolvedor Front-End Sênior',
+    printButton: 'Descarregar / Imprimir PDF',
+    role: 'Desenvolvedor Front-End Sénior',
     location: 'Albergaria-a-Velha, Aveiro, Portugal',
     sections: {
       profile: 'Perfil',
       experience: 'Experiência Profissional',
-      education: 'Formação Acadêmica',
-      skills: 'Habilidades',
+      skills: 'Competências',
       languages: 'Idiomas',
     },
     profileText:
-      'Desenvolvedor Front-End Sênior com mais de 7 anos de experiência em sistemas bancários, e-commerce de luxo, software governamental e marketplace de grande tráfego. Especializado em React, Next.js, TypeScript, Node.js e React Native, com foco em performance, SEO e acessibilidade. Criou um design system com mais de 90 componentes usado por 5 equipas em 5 produtos. Aberto a oportunidades remotas na Europa e no Brasil.',
+      'Desenvolvedor Front-End Sénior com mais de 7 anos de experiência em sistemas bancários, e-commerce de luxo, software governamental e marketplace de grande tráfego. Especializado em React, Next.js, TypeScript, Node.js e React Native, com foco em performance, SEO e acessibilidade. Criou um design system com mais de 90 componentes usado por 5 equipas em 5 produtos. Aberto a oportunidades remotas na Europa e no Brasil.',
     experience: [
       {
         role: 'Desenvolvedor Front-end',
@@ -363,12 +400,6 @@ const pt = {
         ],
       },
     ],
-    education: {
-      degree: 'Bacharelado em Engenharia de Software',
-      period: 'Início Set 2019',
-      institution:
-        'Universidade Cruzeiro do Sul — São Francisco do Sul, Brasil · Em pausa (5º semestre)',
-    },
     skills: [
       {
         title: 'Front-end',
@@ -377,7 +408,7 @@ const pt = {
       },
       {
         title: 'Back-end & APIs',
-        items: 'Node.js, Express, Nest.js, Fastify, Knex.js, Prisma, PostgreSQL',
+        items: 'Node.js, Express, REST APIs',
       },
       {
         title: 'Testes',
@@ -388,12 +419,12 @@ const pt = {
         items: 'Docker, GitLab, Azure DevOps, CI/CD, pnpm, yarn, npm',
       },
       {
-        title: 'Gerenciamento de Estado',
+        title: 'Gestão de Estado',
         items: 'Redux, Zustand, Easy-peasy',
       },
       {
         title: 'Outros',
-        items: 'Three.js, Python, Spring Boot, Zod, React Hook Form, Scrum, Jira',
+        items: 'Zod, React Hook Form, Scrum, Jira',
       },
     ],
     languagesText: <>Português — Nativo &nbsp;·&nbsp; Inglês — A2, nível básico (em andamento)</>,
@@ -407,7 +438,8 @@ const en: typeof pt = {
       { href: '#stack', label: 'Stack' },
       { href: '#projetos', label: 'Projects' },
       { href: '#experiencia', label: 'Experience' },
-      { href: '#contato', label: 'Contact' },
+      { href: '#recomendacoes', label: 'Recommendations' },
+      { href: '#contacto', label: 'Contact' },
       { href: '/cv', label: 'CV' },
     ],
     cta: "Let's talk",
@@ -515,6 +547,7 @@ const en: typeof pt = {
     items: [
       {
         title: 'Marketplace & Price-Comparison Platform',
+        metric: 'Millions of visits',
         description:
           'User-facing interfaces for a price-comparison platform and marketplace with millions of visits. React and Next.js with SSR/SSG strategies, focused on performance, technical SEO, Web Vitals and accessibility.',
         tags: ['React', 'Next.js', 'TypeScript', 'SEO', 'Web Performance'],
@@ -522,6 +555,7 @@ const en: typeof pt = {
       },
       {
         title: 'Case Study — This Portfolio (Open Source)',
+        metric: '~187KB → ~176KB of JS',
         description:
           'Rewrote language resolution to run on the server (React Server Components) instead of client-side Context, cutting the JS shipped on the homepage from ~187KB to ~176KB (gzip, measured with next build). Also added a Vitest/Testing Library test suite, a GitHub Actions CI pipeline (lint, typecheck, tests and build) and accessibility fixes (skip link, aria-expanded on the mobile menu, keyboard navigation).',
         tags: ['Next.js', 'React Server Components', 'Vitest', 'CI/CD', 'Accessibility'],
@@ -529,6 +563,7 @@ const en: typeof pt = {
       },
       {
         title: 'Design System — Banking System',
+        metric: '90+ components · 5 teams · 5 products',
         description:
           'Creation and evolution of the design system for a banking application: 90+ components used by 5 teams across 5 products, ensuring visual consistency and scalability. I built the investment questionnaire form, focused on usability and data validation.',
         tags: ['React', 'Next.js', 'TypeScript', 'Design System'],
@@ -536,6 +571,7 @@ const en: typeof pt = {
       },
       {
         title: 'Luxury E-commerce',
+        metric: '12-person team',
         description:
           'In a 12-person team, new features built from design specs, unit tests, code review and bug fixes for a high-end e-commerce platform.',
         tags: ['React', 'Unit Tests', 'Code Review', 'QA'],
@@ -543,6 +579,7 @@ const en: typeof pt = {
       },
       {
         title: 'Investigative Analysis Software',
+        metric: 'Unit and end-to-end tests',
         description:
           'New features for software used by government organizations, focused on quality, code review and mentoring new developers on the team.',
         tags: ['React', 'Code Review', 'Mentorship'],
@@ -550,6 +587,7 @@ const en: typeof pt = {
       },
       {
         title: 'Fleet Management System',
+        metric: 'Real-time telemetry',
         description:
           'Features for real-time fleet monitoring, telemetry and computer vision, focused on quality and performance.',
         tags: ['React', 'Real-time', 'Performance'],
@@ -627,6 +665,37 @@ const en: typeof pt = {
       },
     ],
   },
+  testimonials: {
+    headingLabel: 'Recommendations',
+    headingTitle: 'What people say about my work',
+    sourceLabel: 'LinkedIn recommendation',
+    items: [
+      {
+        quote:
+          'It is without hesitation that I recommend him for his technical capabilities, commendable attitude, and unwavering commitment to our projects and team. His proficiency in web front-end development, specifically with React, played a pivotal role in the success of the project.',
+        name: 'Diogo Gonçalves da Cunha',
+        role: 'CTO at Bliss Applications (now Associate Partner at Deloitte)',
+      },
+      {
+        quote:
+          "Mauricio's solid knowledge of React, JavaScript and CSS is really worth noting. His commitment to delivering code of the highest caliber speaks volumes about his dedication. A virtuoso at problem solving, he goes above and beyond.",
+        name: 'Vinicius Rodrigues Wovst',
+        role: 'CTO & Co-Founder at Cadex · managed me directly',
+      },
+      {
+        quote:
+          'Mauricio has excellent front-end knowledge, especially in React, and working with him was a great experience. Always willing to help colleagues, he met deadlines and contributed significantly to the project.',
+        name: 'Lucas Massignani Coelho da Silva',
+        role: 'Software Engineer · worked on the same team',
+      },
+      {
+        quote:
+          'Maurício is a hard-working professional, focused on his results. He constantly seeks knowledge to improve his skills and evolves very quickly from the challenges proposed.',
+        name: 'Ícaro Burtet Moura',
+        role: 'RevOps Specialist · managed me directly',
+      },
+    ],
+  },
   contact: {
     headingLabel: 'Next step',
     headingTitle: "Let's build something together?",
@@ -634,7 +703,7 @@ const en: typeof pt = {
     paragraph:
       'Based in Albergaria-a-Velha, Aveiro, Portugal. Reach out directly by email or through the channels below — I usually reply within 1 business day.',
     cta: 'Send an email',
-    channelLabels: ['Email', 'Phone', 'LinkedIn', 'GitHub'],
+    channelLabels: ['Email', 'LinkedIn', 'GitHub'],
   },
   footer: {
     rights: 'All rights reserved.',
@@ -648,7 +717,6 @@ const en: typeof pt = {
     sections: {
       profile: 'Profile',
       experience: 'Professional Experience',
-      education: 'Education',
       skills: 'Skills',
       languages: 'Languages',
     },
@@ -743,12 +811,6 @@ const en: typeof pt = {
         ],
       },
     ],
-    education: {
-      degree: "Bachelor's Degree in Software Engineering",
-      period: 'Started Sep 2019',
-      institution:
-        'Universidade Cruzeiro do Sul — São Francisco do Sul, Brazil · On hold (5th semester)',
-    },
     skills: [
       {
         title: 'Front-end',
@@ -757,7 +819,7 @@ const en: typeof pt = {
       },
       {
         title: 'Back-end & APIs',
-        items: 'Node.js, Express, Nest.js, Fastify, Knex.js, Prisma, PostgreSQL',
+        items: 'Node.js, Express, REST APIs',
       },
       {
         title: 'Testing',
@@ -773,7 +835,7 @@ const en: typeof pt = {
       },
       {
         title: 'Other',
-        items: 'Three.js, Python, Spring Boot, Zod, React Hook Form, Scrum, Jira',
+        items: 'Zod, React Hook Form, Scrum, Jira',
       },
     ],
     languagesText: <>Portuguese — Native &nbsp;·&nbsp; English — A2, basic level (in progress)</>,

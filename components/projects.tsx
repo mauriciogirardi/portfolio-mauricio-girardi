@@ -48,7 +48,8 @@ export function Projects({ t }: { t: Translations['projects'] }) {
                 )}
               </div>
 
-              <p className="mb-4 font-mono text-xs text-primary">{COMPANIES[index]}</p>
+              <p className="mb-1 font-mono text-xs text-primary">{COMPANIES[index]}</p>
+              <p className="mb-4 text-xl font-bold text-gradient">{project.metric}</p>
 
               <p className="mb-5 flex-1 text-sm leading-6 text-muted-foreground">
                 {project.description}

@@ -7,20 +7,9 @@ import { Hero } from '@/components/hero'
 import { Navbar } from '@/components/navbar'
 import { Projects } from '@/components/projects'
 import { Stack } from '@/components/stack'
+import { Testimonials } from '@/components/testimonials'
 import { getLanguage } from '@/lib/i18n/get-language'
 import { translations } from '@/lib/i18n/translations'
-import { SITE_URL } from '@/lib/site'
-
-const PERSON_JSON_LD = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: 'Mauricio Girardi',
-  jobTitle: 'Senior Front-End Engineer',
-  url: SITE_URL,
-  email: 'mailto:devmauriciogirardi@gmail.com',
-  knowsAbout: ['React', 'Next.js', 'TypeScript', 'Design Systems', 'Core Web Vitals'],
-  sameAs: ['https://github.com/mauriciogirardi', 'https://www.linkedin.com/in/mauricio-girardi/'],
-}
 
 export default async function Home() {
   const language = await getLanguage()
@@ -28,11 +17,6 @@ export default async function Home() {
 
   return (
     <div className="relative flex flex-1 flex-col overflow-x-hidden">
-      <script
-        type="application/ld+json"
-        // biome-ignore lint/security/noDangerouslySetInnerHtml: static JSON-LD structured data, no user input
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(PERSON_JSON_LD) }}
-      />
       <BackgroundGrid />
       <a
         href="#main-content"
@@ -52,6 +36,7 @@ export default async function Home() {
         <Stack t={t.stack} />
         <Projects t={t.projects} />
         <Experience t={t.experience} />
+        <Testimonials t={t.testimonials} />
         <Contact t={t.contact} />
       </main>
       <Footer t={t.footer} />

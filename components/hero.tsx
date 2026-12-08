@@ -38,7 +38,7 @@ export function Hero({ t }: { t: Translations['hero'] }) {
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href="#contato"
+            href="#contacto"
             className="rounded-full border border-card-border px-6 py-3 text-sm font-medium transition-colors hover:border-primary/50"
           >
             {t.ctaSecondary}
