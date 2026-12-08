@@ -187,7 +187,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remoto',
         description:
-          'Atuo no desenvolvimento de interfaces para uma plataforma de comparação de preços e marketplace com milhões de acessos, com React e Next.js e foco em performance, SEO técnico, Web Vitals e acessibilidade, incluindo estratégias de renderização SSR/SSG. Escrevo testes automatizados para garantir a qualidade do código e exploro a aplicação de IAs para otimizar processos de desenvolvimento e a experiência do usuário.',
+          'Desenvolvimento de interfaces orientadas ao utilizador para uma plataforma de comparação de preços e marketplace com milhões de acessos, com foco em performance web, acessibilidade e SEO.\n• Aplicações React e Next.js, com estratégias de renderização SSR/SSG conforme o contexto\n• Arquitetura de componentes reutilizáveis para consistência e escalabilidade\n• Integração com APIs e robustez da comunicação frontend–backend\nTech: React, Next.js, TypeScript, JavaScript, HTML5, CSS3',
       },
       {
         period: 'Mai 2024 — Set 2026',
@@ -195,7 +195,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Aveiro, Portugal · Remoto',
         description:
-          'Atuei no desenvolvimento de um sistema bancário, responsável pela criação e evolução de um design system com mais de 90 componentes, usado por 5 equipas em 5 produtos. Trabalhei com arquitetura de micro-frontends e fiz trabalhos com React Native. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados, além de colaborar na arquitetura e implementação de funcionalidades-chave do sistema. Também atuei como team leader, com foco em performance, acessibilidade e boas práticas de desenvolvimento.',
+          'Desenvolvimento frontend de um sistema bancário, com responsabilidade pelo design system.\n• Criação e evolução do design system: mais de 90 componentes usados por 5 equipas em 5 produtos\n• Arquitetura de micro-frontends (MFE) com React e TypeScript\n• Também fiz trabalhos com React Native\n• Investigação, planeamento, code review e pair programming\nTech: React, TypeScript, React Native, Styled Components, Jest, Scrum, Micro-frontends',
       },
       {
         period: 'Mar 2024 — Mai 2024',
@@ -203,7 +203,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Portugal · Presencial',
         description:
-          'Desenvolvi jogos retrô e soluções interativas para eventos com a Play Machine, incluindo gamificação, cadastro de participantes e distribuição de prêmios. Também mantive sites em WordPress, personalizando interfaces de acordo com a identidade visual de cada cliente.',
+          'Desenvolvimento de jogos retro e soluções interativas para eventos com a Play Machine: gamificação, experiências fotográficas dinâmicas e integrações para eventos ao vivo, para aumentar o envolvimento do público e a interação com as marcas.\nTech: JavaScript, HTML, CSS, Node.js, APIs (comunicação hardware–software)',
       },
       {
         period: 'Dez 2023 — Mai 2024',
@@ -211,7 +211,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remoto',
         description:
-          'Atuei em sistemas de eventos e numa plataforma de ensino com React, Next.js, TypeScript, Tailwind CSS e Vitest: novas funcionalidades, atualização de layout, melhorias de responsividade e correção de bugs. Otimizei o carregamento de imagens e vídeos na plataforma de ensino.',
+          'Trabalho freelance de frontend em sistemas de eventos e numa plataforma de ensino: novas funcionalidades, atualizações de layout, melhorias de responsividade e correção de bugs. Otimização do carregamento de imagens e vídeos na plataforma de ensino.\nTech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
       },
       {
         period: 'Jun 2023 — Jan 2024',
@@ -219,7 +219,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remoto',
         description:
-          'Numa equipa de 12 pessoas, desenvolvimento de um e-commerce para uma empresa de luxo: criação de novas funcionalidades a partir do design, apoio ao time de QA nos testes do sistema, escrita de testes unitários, code review e correção de bugs.',
+          'Trabalho numa equipa de 12 pessoas a entregar uma plataforma de e-commerce para uma marca de luxo.\n• Novas funcionalidades a partir de especificações de design\n• Testes unitários e apoio à equipa de QA\n• Code review e correção de bugs\nTech: React, Next.js, TypeScript, Styled Components, REST APIs, Jest/React Testing Library, Scrum',
       },
       {
         period: 'Nov 2021 — Mai 2023',
@@ -227,7 +227,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Florianópolis, SC, Brasil · Remoto',
         description:
-          'Desenvolvimento frontend de um sistema de análise investigativa para forças de segurança, construído com React. Responsável por um módulo de ponta a ponta — análise, planejamento, design e desenvolvimento — e pela criação da suíte de testes automatizados (unitários e end-to-end), com code review e pair programming.',
+          'Desenvolvimento frontend de um sistema para forças de segurança, construído com React.\n• Responsabilidade por um módulo do sistema de ponta a ponta: análise, planeamento, design e desenvolvimento\n• Criação da suite de testes automatizados (unitários e end-to-end)\n• Code review e pair programming\nTech: React, TypeScript, Redux, Styled Components, Material UI, Tailwind CSS, Jest, Cypress, REST APIs, GitLab',
       },
       {
         period: 'Mar 2021 — Out 2021',
@@ -235,7 +235,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Remoto',
         description:
-          'Desenvolvimento frontend para produtos de rastreamento e gestão de frotas: linearidade de estoque considerando lead time e vendas em tempo real, monitoramento de veículos com telemetria, câmeras de fadiga e visão computacional. Responsável por um módulo do sistema e pela criação de testes automatizados, com code review e pair programming.',
+          'Desenvolvimento frontend para produtos de rastreamento de veículos.\n• Responsabilidade por um módulo do sistema: análise, planeamento, design e desenvolvimento\n• Criação de testes automatizados; code review e pair programming\nTech: React, JavaScript, Redux, Material UI, Tailwind CSS, Jest, Cypress, REST APIs',
       },
       {
         period: 'Jan 2020 — Jun 2020',
@@ -243,7 +243,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Part-time · Jaraguá do Sul, SC, Brasil · Presencial',
         description:
-          'Landing page institucional com simulador de empréstimos para clientes de microcrédito consultarem informações e simularem contratações. Responsável pelo desenvolvimento e manutenção de SPAs em React.js.',
+          'Landing page institucional com simulador de empréstimos para clientes de microcrédito consultarem informações e simularem contratações. Responsável pelo desenvolvimento e manutenção de SPAs em React.js.\nTech: React, JavaScript, HTML5, CSS3, Git/GitHub',
       },
     ],
   },
@@ -280,10 +280,11 @@ const pt = {
         location: 'Porto, Portugal',
         period: 'Set 2026 — Atual',
         bullets: [
-          'Desenvolve interfaces para plataforma de comparação de preços e marketplace com milhões de acessos, com React e Next.js, foco em performance, SEO técnico, Web Vitals e acessibilidade (SSR/SSG).',
-          'Constrói interfaces responsivas e acessíveis seguindo boas práticas de acessibilidade.',
-          'Escreve testes automatizados para garantir a qualidade e a confiabilidade do código.',
-          'Explora a aplicação de IAs para otimizar fluxos de desenvolvimento e experiência do usuário.',
+          'Desenvolvimento de interfaces orientadas ao utilizador para uma plataforma de comparação de preços e marketplace com milhões de acessos, com foco em performance web, acessibilidade e SEO.',
+          'Aplicações React e Next.js, com estratégias de renderização SSR/SSG conforme o contexto',
+          'Arquitetura de componentes reutilizáveis para consistência e escalabilidade',
+          'Integração com APIs e robustez da comunicação frontend–backend',
+          'Tech: React, Next.js, TypeScript, JavaScript, HTML5, CSS3',
         ],
       },
       {
@@ -291,12 +292,12 @@ const pt = {
         location: 'Aveiro, Portugal',
         period: 'Mai 2024 — Set 2026',
         bullets: [
-          'Criou e evoluiu um design system bancário com mais de 90 componentes, usado por 5 equipas em 5 produtos; trabalhos com micro-frontends e React Native.',
-          'Desenvolveu um formulário de questionário de investimentos com ênfase em usabilidade e validação de dados.',
-          'Colaborou na arquitetura do sistema e implementou funcionalidades principais.',
-          'Otimizou performance e acessibilidade seguindo as melhores práticas do mercado.',
-          'Apoiou novos membros da equipe para acelerar o onboarding.',
-          'Realizou revisões de código, escreveu testes unitários e corrigiu bugs.',
+          'Desenvolvimento frontend de um sistema bancário, com responsabilidade pelo design system.',
+          'Criação e evolução do design system: mais de 90 componentes usados por 5 equipas em 5 produtos',
+          'Arquitetura de micro-frontends (MFE) com React e TypeScript',
+          'Também fiz trabalhos com React Native',
+          'Investigação, planeamento, code review e pair programming',
+          'Tech: React, TypeScript, React Native, Styled Components, Jest, Scrum, Micro-frontends',
         ],
       },
       {
@@ -304,17 +305,17 @@ const pt = {
         location: 'Portugal',
         period: 'Mar 2024 — Mai 2024',
         bullets: [
-          'Desenvolveu jogos retrô e soluções interativas para eventos com a Play Machine: gamificação, cadastro de participantes e distribuição de prêmios.',
-          'Manteve sites em WordPress, personalizando interfaces conforme a identidade visual de cada cliente.',
+          'Desenvolvimento de jogos retro e soluções interativas para eventos com a Play Machine: gamificação, experiências fotográficas dinâmicas e integrações para eventos ao vivo, para aumentar o envolvimento do público e a interação com as marcas.',
+          'Tech: JavaScript, HTML, CSS, Node.js, APIs (comunicação hardware–software)',
         ],
       },
       {
         role: 'Desenvolvedor Front-end (Freelance)',
-        location: 'Remoto, Portugal',
+        location: 'Portugal · Remoto',
         period: 'Dez 2023 — Mai 2024',
         bullets: [
-          'Sistemas de eventos e plataforma de ensino com React, Next.js, TypeScript, Tailwind CSS e Vitest; otimizou o carregamento de imagens e vídeos.',
-          'Corrigiu bugs e entregou novas funcionalidades com melhorias de UI.',
+          'Trabalho freelance de frontend em sistemas de eventos e numa plataforma de ensino: novas funcionalidades, atualizações de layout, melhorias de responsividade e correção de bugs. Otimização do carregamento de imagens e vídeos na plataforma de ensino.',
+          'Tech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
         ],
       },
       {
@@ -322,36 +323,43 @@ const pt = {
         location: 'Porto, Portugal',
         period: 'Jun 2023 — Jan 2024',
         bullets: [
-          'Numa equipa de 12 pessoas, desenvolveu uma plataforma de e-commerce de luxo.',
-          'Implementou novas funcionalidades com base em especificações de design.',
-          'Colaborou com a equipe de QA nos testes e garantiu a qualidade do código por meio de revisões e testes unitários.',
+          'Trabalho numa equipa de 12 pessoas a entregar uma plataforma de e-commerce para uma marca de luxo.',
+          'Novas funcionalidades a partir de especificações de design',
+          'Testes unitários e apoio à equipa de QA',
+          'Code review e correção de bugs',
+          'Tech: React, Next.js, TypeScript, Styled Components, REST APIs, Jest/React Testing Library, Scrum',
         ],
       },
       {
         role: 'Desenvolvedor Front-end',
-        location: 'Remoto',
+        location: 'Florianópolis, SC, Brasil · Remoto',
         period: 'Nov 2021 — Mai 2023',
         bullets: [
-          'Sistema de análise investigativa para forças de segurança em React; responsável por um módulo de ponta a ponta e pela suíte de testes automatizados.',
-          'Desenvolveu novas funcionalidades, realizou revisões de código e apoiou testes de QA.',
-          'Auxiliou no onboarding de novos desenvolvedores.',
+          'Desenvolvimento frontend de um sistema para forças de segurança, construído com React.',
+          'Responsabilidade por um módulo do sistema de ponta a ponta: análise, planeamento, design e desenvolvimento',
+          'Criação da suite de testes automatizados (unitários e end-to-end)',
+          'Code review e pair programming',
+          'Tech: React, TypeScript, Redux, Styled Components, Material UI, Tailwind CSS, Jest, Cypress, REST APIs, GitLab',
         ],
       },
       {
-        role: 'Desenvolvedor Front-end Júnior',
+        role: 'Desenvolvedor Front-end',
         location: 'Remoto',
         period: 'Mar 2021 — Out 2021',
         bullets: [
-          'Produtos de rastreamento e gestão de frotas com telemetria em tempo real, monitoramento de fadiga e visão computacional; responsável por um módulo e testes automatizados.',
-          'Entregou funcionalidades de alta qualidade em múltiplos produtos com foco em performance.',
+          'Desenvolvimento frontend para produtos de rastreamento de veículos.',
+          'Responsabilidade por um módulo do sistema: análise, planeamento, design e desenvolvimento',
+          'Criação de testes automatizados; code review e pair programming',
+          'Tech: React, JavaScript, Redux, Material UI, Tailwind CSS, Jest, Cypress, REST APIs',
         ],
       },
       {
         role: 'Desenvolvedor Front-end',
-        location: 'Jaraguá do Sul, Brasil',
+        location: 'Jaraguá do Sul, SC, Brasil · Presencial',
         period: 'Jan 2020 — Jun 2020',
         bullets: [
-          'Desenvolveu e manteve SPAs em React.js para landing pages e sistemas de simulação de empréstimos.',
+          'Landing page institucional com simulador de empréstimos para clientes de microcrédito consultarem informações e simularem contratações. Responsável pelo desenvolvimento e manutenção de SPAs em React.js.',
+          'Tech: React, JavaScript, HTML5, CSS3, Git/GitHub',
         ],
       },
     ],
@@ -559,7 +567,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remote',
         description:
-          'I build user-facing interfaces for a price-comparison platform and marketplace with millions of visits, using React and Next.js with a focus on performance, technical SEO, Web Vitals and accessibility, including SSR/SSG rendering strategies. I write automated tests to ensure code quality and explore the use of AI to optimize development workflows and user experience.',
+          'Building user-facing interfaces for a price-comparison platform and marketplace with millions of visits, with a focus on web performance, accessibility and SEO.\n• React and Next.js applications, choosing SSR/SSG rendering strategies per context\n• Reusable component architecture for consistency and scalability\n• API integration and frontend–backend communication robustness\nTech: React, Next.js, TypeScript, JavaScript, HTML5, CSS3',
       },
       {
         period: 'May 2024 — Sep 2026',
@@ -567,7 +575,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Aveiro, Portugal · Remote',
         description:
-          'I worked on the development of a banking system, responsible for building and evolving a design system with 90+ components used by 5 teams across 5 products. I worked with micro-frontend architecture and contributed to React Native work. I built the investment questionnaire form, focused on usability and data validation, and collaborated on the architecture and implementation of key system features. I also acted as team leader, focusing on performance, accessibility and development best practices.',
+          'Frontend development of a banking system, with ownership of the design system.\n• Built and evolved the design system: 90+ components used by 5 teams across 5 products\n• Micro-frontend (MFE) architecture with React and TypeScript\n• Also contributed to React Native work\n• Research, planning, code review and pair programming\nTech: React, TypeScript, React Native, Styled Components, Jest, Scrum, Micro-frontends',
       },
       {
         period: 'Mar 2024 — May 2024',
@@ -575,7 +583,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Portugal · On-site',
         description:
-          "I built retro games and interactive event solutions with Play Machine, including gamification, participant registration and prize distribution. I also maintained WordPress sites, customizing interfaces to match each client's visual identity.",
+          'Developed retro games and interactive event solutions with the Play Machine: gamification, dynamic photo experiences and live-event integrations to increase audience engagement and brand interaction.\nTech: JavaScript, HTML, CSS, Node.js, APIs (hardware–software communication)',
       },
       {
         period: 'Dec 2023 — May 2024',
@@ -583,7 +591,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remote',
         description:
-          'I worked on event management systems and an e-learning platform with React, Next.js, TypeScript, Tailwind CSS and Vitest: new features, layout updates, responsiveness improvements and bug fixing. I optimized image and video loading on the e-learning platform.',
+          'Freelance frontend work on event systems and a teaching platform: new features, layout updates, responsiveness improvements and bug fixing. Optimized image and video loading on the teaching platform.\nTech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
       },
       {
         period: 'Jun 2023 — Jan 2024',
@@ -591,7 +599,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remote',
         description:
-          'In a 12-person team, development of an e-commerce platform for a luxury brand: building new features from design specs, supporting the QA team with system testing, writing unit tests, code review and bug fixes.',
+          'Worked in a 12-person team delivering an e-commerce platform for a luxury brand.\n• New features based on design specifications\n• Unit tests and support to the QA team\n• Code review and bug fixing\nTech: React, Next.js, TypeScript, Styled Components, REST APIs, Jest/React Testing Library, Scrum',
       },
       {
         period: 'Nov 2021 — May 2023',
@@ -599,7 +607,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Florianópolis, SC, Brazil · Remote',
         description:
-          'Frontend development of an investigative analysis system for law-enforcement use, built with React. Owned a system module end to end — analysis, planning, design and development — and created the automated test suite (unit and end-to-end), with code review and pair programming.',
+          'Frontend development of a system for law-enforcement use, built with React.\n• Owned a system module end to end: analysis, planning, design and development\n• Created the automated test suite (unit and end-to-end)\n• Code review and pair programming\nTech: React, TypeScript, Redux, Styled Components, Material UI, Tailwind CSS, Jest, Cypress, REST APIs, GitLab',
       },
       {
         period: 'Mar 2021 — Oct 2021',
@@ -607,7 +615,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Remote',
         description:
-          'Frontend development for vehicle-tracking and fleet management products: inventory linearity considering lead time and real-time sales, vehicle monitoring with telemetry, fatigue cameras and computer vision. Owned a system module and created automated tests, with code review and pair programming.',
+          'Frontend development for vehicle-tracking products.\n• Owned a system module: analysis, planning, design and development\n• Created automated tests; code review and pair programming\nTech: React, JavaScript, Redux, Material UI, Tailwind CSS, Jest, Cypress, REST APIs',
       },
       {
         period: 'Jan 2020 — Jun 2020',
@@ -615,7 +623,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Part-time · Jaraguá do Sul, SC, Brazil · On-site',
         description:
-          'Corporate landing page with a loan simulator for microcredit clients to check information and simulate loan applications. Responsible for developing and maintaining SPAs in React.js.',
+          'Corporate landing page with a loan simulator for microcredit clients to check information and simulate loan applications. Responsible for developing and maintaining SPAs in React.js.\nTech: React, JavaScript, HTML5, CSS3, Git/GitHub',
       },
     ],
   },
@@ -652,10 +660,11 @@ const en: typeof pt = {
         location: 'Porto, Portugal',
         period: 'Sep 2026 — Present',
         bullets: [
-          'Builds interfaces for a price-comparison platform and marketplace with millions of visits, with React and Next.js, focused on performance, technical SEO, Web Vitals and accessibility (SSR/SSG).',
-          'Builds responsive and accessible interfaces following accessibility best practices.',
-          'Writes automated tests to ensure code quality and reliability.',
-          'Explores AI applications to optimize development workflows and user experience.',
+          'Building user-facing interfaces for a price-comparison platform and marketplace with millions of visits, with a focus on web performance, accessibility and SEO.',
+          'React and Next.js applications, choosing SSR/SSG rendering strategies per context',
+          'Reusable component architecture for consistency and scalability',
+          'API integration and frontend–backend communication robustness',
+          'Tech: React, Next.js, TypeScript, JavaScript, HTML5, CSS3',
         ],
       },
       {
@@ -663,12 +672,12 @@ const en: typeof pt = {
         location: 'Aveiro, Portugal',
         period: 'May 2024 — Sep 2026',
         bullets: [
-          'Built and evolved a banking design system with 90+ components used by 5 teams across 5 products; micro-frontend and React Native work.',
-          'Built an investment questionnaire form with an emphasis on usability and data validation.',
-          'Collaborated on the system architecture and implemented core features.',
-          'Optimized performance and accessibility following market best practices.',
-          'Supported new team members to speed up onboarding.',
-          'Performed code reviews, wrote unit tests and fixed bugs.',
+          'Frontend development of a banking system, with ownership of the design system.',
+          'Built and evolved the design system: 90+ components used by 5 teams across 5 products',
+          'Micro-frontend (MFE) architecture with React and TypeScript',
+          'Also contributed to React Native work',
+          'Research, planning, code review and pair programming',
+          'Tech: React, TypeScript, React Native, Styled Components, Jest, Scrum, Micro-frontends',
         ],
       },
       {
@@ -676,17 +685,17 @@ const en: typeof pt = {
         location: 'Portugal',
         period: 'Mar 2024 — May 2024',
         bullets: [
-          'Built retro games and interactive event solutions with Play Machine: gamification, participant registration and prize distribution.',
-          "Maintained WordPress sites, customizing interfaces to match each client's visual identity.",
+          'Developed retro games and interactive event solutions with the Play Machine: gamification, dynamic photo experiences and live-event integrations to increase audience engagement and brand interaction.',
+          'Tech: JavaScript, HTML, CSS, Node.js, APIs (hardware–software communication)',
         ],
       },
       {
         role: 'Front-end Developer (Freelance)',
-        location: 'Remote, Portugal',
+        location: 'Portugal · Remote',
         period: 'Dec 2023 — May 2024',
         bullets: [
-          'Event systems and e-learning platform with React, Next.js, TypeScript, Tailwind CSS and Vitest; optimized image and video loading.',
-          'Fixed bugs and delivered new features with UI improvements.',
+          'Freelance frontend work on event systems and a teaching platform: new features, layout updates, responsiveness improvements and bug fixing. Optimized image and video loading on the teaching platform.',
+          'Tech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
         ],
       },
       {
@@ -694,36 +703,43 @@ const en: typeof pt = {
         location: 'Porto, Portugal',
         period: 'Jun 2023 — Jan 2024',
         bullets: [
-          'In a 12-person team, developed a luxury e-commerce platform.',
-          'Implemented new features based on design specifications.',
-          'Collaborated with the QA team on testing and ensured code quality through reviews and unit tests.',
+          'Worked in a 12-person team delivering an e-commerce platform for a luxury brand.',
+          'New features based on design specifications',
+          'Unit tests and support to the QA team',
+          'Code review and bug fixing',
+          'Tech: React, Next.js, TypeScript, Styled Components, REST APIs, Jest/React Testing Library, Scrum',
         ],
       },
       {
         role: 'Front-end Developer',
-        location: 'Remote',
+        location: 'Florianópolis, SC, Brazil · Remote',
         period: 'Nov 2021 — May 2023',
         bullets: [
-          'Investigative analysis system for law-enforcement use in React; owned a module end to end and created the automated test suite.',
-          'Developed new features, performed code reviews and supported QA testing.',
-          'Helped onboard new developers.',
+          'Frontend development of a system for law-enforcement use, built with React.',
+          'Owned a system module end to end: analysis, planning, design and development',
+          'Created the automated test suite (unit and end-to-end)',
+          'Code review and pair programming',
+          'Tech: React, TypeScript, Redux, Styled Components, Material UI, Tailwind CSS, Jest, Cypress, REST APIs, GitLab',
         ],
       },
       {
-        role: 'Junior Front-end Developer',
+        role: 'Front-end Developer',
         location: 'Remote',
         period: 'Mar 2021 — Oct 2021',
         bullets: [
-          'Vehicle-tracking and fleet management products with real-time telemetry, fatigue monitoring and computer vision; owned a module and created automated tests.',
-          'Delivered high-quality features across multiple products with a focus on performance.',
+          'Frontend development for vehicle-tracking products.',
+          'Owned a system module: analysis, planning, design and development',
+          'Created automated tests; code review and pair programming',
+          'Tech: React, JavaScript, Redux, Material UI, Tailwind CSS, Jest, Cypress, REST APIs',
         ],
       },
       {
         role: 'Front-end Developer',
-        location: 'Jaraguá do Sul, Brazil',
+        location: 'Jaraguá do Sul, SC, Brazil · On-site',
         period: 'Jan 2020 — Jun 2020',
         bullets: [
-          'Developed and maintained SPAs in React.js for landing pages and loan simulation systems.',
+          'Corporate landing page with a loan simulator for microcredit clients to check information and simulate loan applications. Responsible for developing and maintaining SPAs in React.js.',
+          'Tech: React, JavaScript, HTML5, CSS3, Git/GitHub',
         ],
       },
     ],

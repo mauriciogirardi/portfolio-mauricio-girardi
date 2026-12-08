@@ -31,7 +31,7 @@ export function Experience({ t }: { t: Translations['experience'] }) {
               <h3 className="mt-1 text-lg font-semibold">{item.role}</h3>
               <p className="text-sm text-muted-foreground">{COMPANIES[index]}</p>
               <p className="mt-0.5 font-mono text-xs text-muted-foreground">{item.meta}</p>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-muted-foreground">
+              <p className="mt-3 max-w-2xl whitespace-pre-line text-sm leading-6 text-muted-foreground">
                 {item.description}
               </p>
             </div>
