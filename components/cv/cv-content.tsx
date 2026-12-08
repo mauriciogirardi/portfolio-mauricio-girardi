@@ -9,12 +9,13 @@ import { PrintButton } from './print-button'
 
 const EXPERIENCE_COMPANIES = [
   'KuantoKusta',
-  'ItSector',
-  'Tagcodes',
+  'ITSector',
+  'EVOKE IT — Innovation Studio',
+  'Tagcoders',
   'Bliss Applications',
   'Cognyte',
   'Denox / Maxtrack',
-  'Bom',
+  'BOM',
 ]
 
 export function CvContent({ t, language }: { t: Translations; language: Language }) {

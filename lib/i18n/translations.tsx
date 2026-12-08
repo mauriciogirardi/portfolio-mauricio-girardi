@@ -25,7 +25,7 @@ const pt = {
   languageToggle: 'Alternar idioma',
   skipToContent: 'Pular para o conteúdo',
   hero: {
-    availability: 'Disponível para novos projetos',
+    availability: 'Aberto a oportunidades remotas',
     titleLine1: 'Eu crio interfaces',
     titleLine2: 'rápidas, sólidas e escaláveis.',
     intro: (
@@ -44,10 +44,10 @@ const pt = {
     stats: {
       experienceLabel: 'Experiência',
       experienceValue: '7+ anos',
-      projectsLabel: 'Projetos',
-      projectsValue: '30+',
+      projectsLabel: 'Componentes de design system',
+      projectsValue: '90+',
       stackLabel: 'Stack',
-      stackValue: 'React / Next.js',
+      stackValue: 'React / Next.js / TypeScript',
     },
   },
   about: {
@@ -64,14 +64,15 @@ const pt = {
     ),
     paragraph2: (
       <>
-        Recentemente liderei tecnicamente o front-end de um sistema bancário na ITSector, onde
-        também fui responsável pelo design system do produto. Gosto de código limpo, acessibilidade
-        e decisões orientadas por dados e experiência do usuário.
+        Recentemente liderei tecnicamente o front-end de um sistema bancário na ITSector, onde fui
+        responsável por um design system com mais de 90 componentes, usado por 5 equipas em 5
+        produtos, além de trabalhos com micro-frontends e React Native. Gosto de código limpo,
+        acessibilidade e decisões orientadas por dados e experiência do usuário.
       </>
     ),
     highlights: [
       'Arquitetura de aplicações React e Next.js escaláveis e de fácil manutenção',
-      'Design systems consistentes e acessíveis, usados por múltiplos times de produto',
+      'Design system com 90+ componentes, usado por 5 equipas em 5 produtos',
       'Cultura de testes automatizados, CI/CD e code review',
       'Liderança técnica e mentoria de desenvolvedores pleno/júnior',
     ],
@@ -82,7 +83,15 @@ const pt = {
     groups: [
       {
         title: 'Front-End Core',
-        items: ['React', 'Next.js', 'TypeScript', 'Redux / Zustand', 'React Query'],
+        items: [
+          'React',
+          'Next.js',
+          'TypeScript',
+          'React Native',
+          'Node.js',
+          'Redux / Zustand',
+          'React Query',
+        ],
       },
       {
         title: 'UI & Design Systems',
@@ -100,7 +109,13 @@ const pt = {
       },
       {
         title: 'Qualidade & Ferramentas',
-        items: ['Jest / Testing Library', 'Playwright', 'Git & Code Review', 'CI/CD', 'Docker'],
+        items: [
+          'Jest / Vitest / Testing Library',
+          'Playwright',
+          'Git & Code Review',
+          'CI/CD',
+          'Docker',
+        ],
       },
     ],
   },
@@ -122,14 +137,14 @@ const pt = {
       {
         title: 'Design System — Sistema Bancário',
         description:
-          'Criação e evolução do design system de uma aplicação bancária, garantindo consistência visual e escalabilidade. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados.',
+          'Criação e evolução do design system de uma aplicação bancária: mais de 90 componentes usados por 5 equipas em 5 produtos, com consistência visual e escalabilidade. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados.',
         tags: ['React', 'Next.js', 'TypeScript', 'Design System'],
         repoUrl: undefined,
       },
       {
         title: 'E-commerce de Luxo',
         description:
-          'Novas funcionalidades a partir do design, testes unitários, code review e correção de bugs para uma plataforma de e-commerce de alto padrão.',
+          'Numa equipa de 12 pessoas, novas funcionalidades a partir do design, testes unitários, code review e correção de bugs para uma plataforma de e-commerce de alto padrão.',
         tags: ['React', 'Testes Unitários', 'Code Review', 'QA'],
         repoUrl: undefined,
       },
@@ -155,11 +170,11 @@ const pt = {
     roles: [
       {
         period: 'Set 2026 — Atual',
-        duration: '< 1 mês',
+        duration: '3 meses',
         role: 'Frontend Developer',
-        meta: 'Full-time · Porto, Portugal · Remoto / Híbrido',
+        meta: 'Full-time · Porto, Portugal · Remoto',
         description:
-          'Atuo no desenvolvimento de plataformas de e-commerce com Next.js, com foco em SEO técnico, Web Vitals e performance. Responsável por construir interfaces responsivas e acessíveis, seguindo boas práticas de acessibilidade. Escrevo testes automatizados para garantir a qualidade do código e exploro a aplicação de IAs para otimizar processos de desenvolvimento e a experiência do usuário.',
+          'Atuo no desenvolvimento de interfaces para uma plataforma de comparação de preços e marketplace com milhões de acessos, com React e Next.js e foco em performance, SEO técnico, Web Vitals e acessibilidade, incluindo estratégias de renderização SSR/SSG. Escrevo testes automatizados para garantir a qualidade do código e exploro a aplicação de IAs para otimizar processos de desenvolvimento e a experiência do usuário.',
       },
       {
         period: 'Mai 2024 — Set 2026',
@@ -167,7 +182,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Aveiro, Portugal · Remoto',
         description:
-          'Atuei no desenvolvimento de um sistema bancário, responsável pela criação do design system, garantindo consistência e escalabilidade na interface da aplicação. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados, além de colaborar na arquitetura e implementação de funcionalidades-chave do sistema. Também atuei como team leader, com foco em performance, acessibilidade e boas práticas de desenvolvimento.',
+          'Atuei no desenvolvimento de um sistema bancário, responsável pela criação e evolução de um design system com mais de 90 componentes, usado por 5 equipas em 5 produtos. Trabalhei com arquitetura de micro-frontends e fiz trabalhos com React Native. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados, além de colaborar na arquitetura e implementação de funcionalidades-chave do sistema. Também atuei como team leader, com foco em performance, acessibilidade e boas práticas de desenvolvimento.',
       },
       {
         period: 'Mar 2024 — Mai 2024',
@@ -183,7 +198,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remoto',
         description:
-          'Atuei em sistemas de eventos, corrigindo bugs e implementando melhorias de responsividade. Também trabalhei em uma plataforma de ensino, com correção de bugs, melhoria de performance, atualização de layout e implementação de novas funcionalidades.',
+          'Atuei em sistemas de eventos e numa plataforma de ensino com React, Next.js, TypeScript, Tailwind CSS e Vitest: novas funcionalidades, atualização de layout, melhorias de responsividade e correção de bugs. Otimizei o carregamento de imagens e vídeos na plataforma de ensino.',
       },
       {
         period: 'Jun 2023 — Jan 2024',
@@ -191,7 +206,7 @@ const pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remoto',
         description:
-          'Desenvolvimento de um e-commerce para uma empresa de luxo: criação de novas funcionalidades a partir do design, apoio ao time de QA nos testes do sistema, escrita de testes unitários, code review e correção de bugs.',
+          'Numa equipa de 12 pessoas, desenvolvimento de um e-commerce para uma empresa de luxo: criação de novas funcionalidades a partir do design, apoio ao time de QA nos testes do sistema, escrita de testes unitários, code review e correção de bugs.',
       },
       {
         period: 'Nov 2021 — Mai 2023',
@@ -222,9 +237,9 @@ const pt = {
   contact: {
     headingLabel: 'Próximo passo',
     headingTitle: 'Vamos construir algo juntos?',
-    heading2: 'Disponível para novos projetos, posições full-time e consultorias técnicas.',
+    heading2: 'Aberto a oportunidades remotas na Europa e no Brasil e a consultorias técnicas.',
     paragraph:
-      'Me chame diretamente por e-mail ou pelas redes abaixo — normalmente respondo em até 1 dia útil.',
+      'Baseado em Albergaria-a-Velha, Aveiro, Portugal. Me chame diretamente por e-mail ou pelas redes abaixo — normalmente respondo em até 1 dia útil.',
     cta: 'Enviar um e-mail',
     channelLabels: ['E-mail', 'Telefone', 'LinkedIn', 'GitHub'],
   },
@@ -236,7 +251,7 @@ const pt = {
     backToPortfolio: 'Voltar ao portfólio',
     printButton: 'Baixar / Imprimir PDF',
     role: 'Desenvolvedor Front-End Sênior',
-    location: 'Aveiro, Portugal',
+    location: 'Albergaria-a-Velha, Aveiro, Portugal',
     sections: {
       profile: 'Perfil',
       experience: 'Experiência Profissional',
@@ -245,14 +260,14 @@ const pt = {
       languages: 'Idiomas',
     },
     profileText:
-      'Desenvolvedor Front-end apaixonado e dedicado, com sólida experiência na criação de experiências digitais envolventes e eficientes. Especializado em ReactJS, Next.js, Node.js e React Native, com atenção aos detalhes, usabilidade e acessibilidade. Confortável em equipes colaborativas e sempre em busca de desafios que impulsionem o crescimento e a inovação. Aberto a novos projetos e colaborações profissionais.',
+      'Desenvolvedor Front-End Sênior com mais de 7 anos de experiência em sistemas bancários, e-commerce de luxo, software governamental e marketplace de grande tráfego. Especializado em React, Next.js, TypeScript, Node.js e React Native, com foco em performance, SEO e acessibilidade. Criou um design system com mais de 90 componentes usado por 5 equipas em 5 produtos. Aberto a oportunidades remotas na Europa e no Brasil.',
     experience: [
       {
         role: 'Desenvolvedor Front-end',
         location: 'Porto, Portugal',
         period: 'Set 2026 — Atual',
         bullets: [
-          'Desenvolve plataformas de e-commerce utilizando Next.js, com foco em SEO técnico e Web Vitals.',
+          'Desenvolve interfaces para plataforma de comparação de preços e marketplace com milhões de acessos, com React e Next.js, foco em performance, SEO técnico, Web Vitals e acessibilidade (SSR/SSG).',
           'Constrói interfaces responsivas e acessíveis seguindo boas práticas de acessibilidade.',
           'Escreve testes automatizados para garantir a qualidade e a confiabilidade do código.',
           'Explora a aplicação de IAs para otimizar fluxos de desenvolvimento e experiência do usuário.',
@@ -263,7 +278,7 @@ const pt = {
         location: 'Aveiro, Portugal',
         period: 'Mai 2024 — Set 2026',
         bullets: [
-          'Contribuiu para o desenvolvimento de um design system para uma plataforma bancária, focado em consistência e escalabilidade.',
+          'Criou e evoluiu um design system bancário com mais de 90 componentes, usado por 5 equipas em 5 produtos; trabalhos com micro-frontends e React Native.',
           'Desenvolveu um formulário de questionário de investimentos com ênfase em usabilidade e validação de dados.',
           'Colaborou na arquitetura do sistema e implementou funcionalidades principais.',
           'Otimizou performance e acessibilidade seguindo as melhores práticas do mercado.',
@@ -272,11 +287,20 @@ const pt = {
         ],
       },
       {
+        role: 'Desenvolvedor Front-end',
+        location: 'Portugal',
+        period: 'Mar 2024 — Mai 2024',
+        bullets: [
+          'Desenvolveu jogos retrô e soluções interativas para eventos com a Play Machine: gamificação, cadastro de participantes e distribuição de prêmios.',
+          'Manteve sites em WordPress, personalizando interfaces conforme a identidade visual de cada cliente.',
+        ],
+      },
+      {
         role: 'Desenvolvedor Front-end (Freelance)',
         location: 'Remoto, Portugal',
-        period: 'Jan 2024 — Nov 2024',
+        period: 'Dez 2023 — Set 2024',
         bullets: [
-          'Melhorou a performance e responsividade de plataformas de gestão de eventos e e-learning.',
+          'Sistemas de eventos e plataforma de ensino com React, Next.js, TypeScript, Tailwind CSS e Vitest; otimizou o carregamento de imagens e vídeos.',
           'Corrigiu bugs e entregou novas funcionalidades com melhorias de UI.',
         ],
       },
@@ -285,7 +309,7 @@ const pt = {
         location: 'Porto, Portugal',
         period: 'Jun 2023 — Jan 2024',
         bullets: [
-          'Desenvolveu uma plataforma de e-commerce de luxo.',
+          'Numa equipa de 12 pessoas, desenvolveu uma plataforma de e-commerce de luxo.',
           'Implementou novas funcionalidades com base em especificações de design.',
           'Colaborou com a equipe de QA nos testes e garantiu a qualidade do código por meio de revisões e testes unitários.',
         ],
@@ -374,7 +398,7 @@ const en: typeof pt = {
   languageToggle: 'Switch language',
   skipToContent: 'Skip to content',
   hero: {
-    availability: 'Available for new projects',
+    availability: 'Open to remote opportunities',
     titleLine1: 'I build interfaces',
     titleLine2: 'fast, robust and scalable.',
     intro: (
@@ -393,10 +417,10 @@ const en: typeof pt = {
     stats: {
       experienceLabel: 'Experience',
       experienceValue: '7+ years',
-      projectsLabel: 'Projects',
-      projectsValue: '30+',
+      projectsLabel: 'Design system components',
+      projectsValue: '90+',
       stackLabel: 'Stack',
-      stackValue: 'React / Next.js',
+      stackValue: 'React / Next.js / TypeScript',
     },
   },
   about: {
@@ -413,14 +437,15 @@ const en: typeof pt = {
     ),
     paragraph2: (
       <>
-        I recently led the front-end technically for a banking system at ITSector, where I was also
-        responsible for the product's design system. I enjoy clean code, accessibility and decisions
-        driven by data and user experience.
+        I recently led the front-end technically for a banking system at ITSector, where I was
+        responsible for a design system with 90+ components used by 5 teams across 5 products,
+        alongside micro-frontend and React Native work. I enjoy clean code, accessibility and
+        decisions driven by data and user experience.
       </>
     ),
     highlights: [
       'Architecture of scalable, maintainable React and Next.js applications',
-      'Consistent, accessible design systems used across multiple product teams',
+      'Design system with 90+ components, used by 5 teams across 5 products',
       'Culture of automated testing, CI/CD and code review',
       'Technical leadership and mentoring of mid-level/junior developers',
     ],
@@ -471,14 +496,14 @@ const en: typeof pt = {
       {
         title: 'Design System — Banking System',
         description:
-          'Creation and evolution of the design system for a banking application, ensuring visual consistency and scalability. I built the investment questionnaire form, focused on usability and data validation.',
+          'Creation and evolution of the design system for a banking application: 90+ components used by 5 teams across 5 products, ensuring visual consistency and scalability. I built the investment questionnaire form, focused on usability and data validation.',
         tags: ['React', 'Next.js', 'TypeScript', 'Design System'],
         repoUrl: undefined,
       },
       {
         title: 'Luxury E-commerce',
         description:
-          'New features built from design specs, unit tests, code review and bug fixes for a high-end e-commerce platform.',
+          'In a 12-person team, new features built from design specs, unit tests, code review and bug fixes for a high-end e-commerce platform.',
         tags: ['React', 'Unit Tests', 'Code Review', 'QA'],
         repoUrl: undefined,
       },
@@ -504,11 +529,11 @@ const en: typeof pt = {
     roles: [
       {
         period: 'Sep 2026 — Present',
-        duration: '< 1 month',
+        duration: '3 months',
         role: 'Frontend Developer',
-        meta: 'Full-time · Porto, Portugal · Remote / Hybrid',
+        meta: 'Full-time · Porto, Portugal · Remote',
         description:
-          'I work on the development of e-commerce platforms with Next.js, focusing on technical SEO, Web Vitals and performance. Responsible for building responsive and accessible interfaces following accessibility best practices. I write automated tests to ensure code quality and explore the use of AI to optimize development workflows and user experience.',
+          'I build user-facing interfaces for a price-comparison platform and marketplace with millions of visits, using React and Next.js with a focus on performance, technical SEO, Web Vitals and accessibility, including SSR/SSG rendering strategies. I write automated tests to ensure code quality and explore the use of AI to optimize development workflows and user experience.',
       },
       {
         period: 'May 2024 — Sep 2026',
@@ -516,7 +541,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Aveiro, Portugal · Remote',
         description:
-          "I worked on the development of a banking system, responsible for building the product's design system, ensuring consistency and scalability across the application's interface. I built the investment questionnaire form, focused on usability and data validation, and collaborated on the architecture and implementation of key system features. I also acted as team leader, focusing on performance, accessibility and development best practices.",
+          'I worked on the development of a banking system, responsible for building and evolving a design system with 90+ components used by 5 teams across 5 products. I worked with micro-frontend architecture and contributed to React Native work. I built the investment questionnaire form, focused on usability and data validation, and collaborated on the architecture and implementation of key system features. I also acted as team leader, focusing on performance, accessibility and development best practices.',
       },
       {
         period: 'Mar 2024 — May 2024',
@@ -532,7 +557,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remote',
         description:
-          'I worked on event management systems, fixing bugs and implementing responsiveness improvements. I also worked on an e-learning platform, fixing bugs, improving performance, updating the layout and implementing new features.',
+          'I worked on event management systems and an e-learning platform with React, Next.js, TypeScript, Tailwind CSS and Vitest: new features, layout updates, responsiveness improvements and bug fixing. I optimized image and video loading on the e-learning platform.',
       },
       {
         period: 'Jun 2023 — Jan 2024',
@@ -540,7 +565,7 @@ const en: typeof pt = {
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remote',
         description:
-          'Development of an e-commerce platform for a luxury brand: building new features from design specs, supporting the QA team with system testing, writing unit tests, code review and bug fixes.',
+          'In a 12-person team, development of an e-commerce platform for a luxury brand: building new features from design specs, supporting the QA team with system testing, writing unit tests, code review and bug fixes.',
       },
       {
         period: 'Nov 2021 — May 2023',
@@ -571,15 +596,15 @@ const en: typeof pt = {
   contact: {
     headingLabel: 'Next step',
     headingTitle: "Let's build something together?",
-    heading2: 'Available for new projects, full-time positions and technical consulting.',
+    heading2: 'Open to remote opportunities in Europe and Brazil, and to technical consulting.',
     paragraph:
-      'Reach out directly by email or through the channels below — I usually reply within 1 business day.',
+      'Based in Albergaria-a-Velha, Aveiro, Portugal. Reach out directly by email or through the channels below — I usually reply within 1 business day.',
     cta: 'Send an email',
     channelLabels: ['Email', 'Phone', 'LinkedIn', 'GitHub'],
   },
   footer: {
     rights: 'All rights reserved.',
-    madeWith: 'Feito com React, Next.js & Tailwind CSS',
+    madeWith: 'Built with React, Next.js & Tailwind CSS',
   },
   cv: {
     backToPortfolio: 'Back to portfolio',
@@ -594,14 +619,14 @@ const en: typeof pt = {
       languages: 'Languages',
     },
     profileText:
-      'Passionate and dedicated Front-end Developer with solid experience building engaging, efficient digital experiences. Specialized in ReactJS, Next.js, Node.js and React Native, with strong attention to detail, usability and accessibility. Comfortable in collaborative teams and always looking for challenges that drive growth and innovation. Open to new projects and professional collaborations.',
+      'Senior Front-End Developer with 7+ years of experience across banking systems, luxury e-commerce, government software and a high-traffic marketplace. Specialized in React, Next.js, TypeScript, Node.js and React Native, focused on performance, SEO and accessibility. Built a design system with 90+ components used by 5 teams across 5 products. Open to remote opportunities in Europe and Brazil.',
     experience: [
       {
         role: 'Front-end Developer',
         location: 'Porto, Portugal',
         period: 'Sep 2026 — Present',
         bullets: [
-          'Develops e-commerce platforms using Next.js, focused on technical SEO and Web Vitals.',
+          'Builds interfaces for a price-comparison platform and marketplace with millions of visits, with React and Next.js, focused on performance, technical SEO, Web Vitals and accessibility (SSR/SSG).',
           'Builds responsive and accessible interfaces following accessibility best practices.',
           'Writes automated tests to ensure code quality and reliability.',
           'Explores AI applications to optimize development workflows and user experience.',
@@ -612,7 +637,7 @@ const en: typeof pt = {
         location: 'Aveiro, Portugal',
         period: 'May 2024 — Sep 2026',
         bullets: [
-          'Contributed to the development of a design system for a banking platform, focused on consistency and scalability.',
+          'Built and evolved a banking design system with 90+ components used by 5 teams across 5 products; micro-frontend and React Native work.',
           'Built an investment questionnaire form with an emphasis on usability and data validation.',
           'Collaborated on the system architecture and implemented core features.',
           'Optimized performance and accessibility following market best practices.',
@@ -621,11 +646,20 @@ const en: typeof pt = {
         ],
       },
       {
+        role: 'Front-end Developer',
+        location: 'Portugal',
+        period: 'Mar 2024 — May 2024',
+        bullets: [
+          'Built retro games and interactive event solutions with Play Machine: gamification, participant registration and prize distribution.',
+          "Maintained WordPress sites, customizing interfaces to match each client's visual identity.",
+        ],
+      },
+      {
         role: 'Front-end Developer (Freelance)',
         location: 'Remote, Portugal',
-        period: 'Jan 2024 — Nov 2024',
+        period: 'Dec 2023 — Sep 2024',
         bullets: [
-          'Improved performance and responsiveness of event management and e-learning platforms.',
+          'Event systems and e-learning platform with React, Next.js, TypeScript, Tailwind CSS and Vitest; optimized image and video loading.',
           'Fixed bugs and delivered new features with UI improvements.',
         ],
       },
@@ -634,7 +668,7 @@ const en: typeof pt = {
         location: 'Porto, Portugal',
         period: 'Jun 2023 — Jan 2024',
         bullets: [
-          'Developed a luxury e-commerce platform.',
+          'In a 12-person team, developed a luxury e-commerce platform.',
           'Implemented new features based on design specifications.',
           'Collaborated with the QA team on testing and ensured code quality through reviews and unit tests.',
         ],
