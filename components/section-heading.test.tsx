@@ -3,11 +3,9 @@ import { describe, expect, it } from 'vitest'
 import { SectionHeading } from './section-heading'
 
 describe('SectionHeading', () => {
-  it('renders the index, label and title', () => {
-    render(<SectionHeading index="01" label="Quem sou eu" title="Sobre mim" />)
+  it('renders the title as a level-2 heading', () => {
+    render(<SectionHeading title="Sobre mim" />)
 
-    expect(screen.getByText('01')).toBeInTheDocument()
-    expect(screen.getByText('Quem sou eu')).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: 'Sobre mim' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 2, name: 'Sobre mim' })).toBeInTheDocument()
   })
 })

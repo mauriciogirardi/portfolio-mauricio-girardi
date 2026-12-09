@@ -35,17 +35,17 @@ export function ThemeToggle({ label }: { label: string }) {
       type="button"
       onClick={toggle}
       aria-label={label}
-      className="group relative flex h-9 w-9 items-center justify-center rounded-full border border-card-border bg-card transition-colors hover:border-primary/50"
+      className="group relative flex h-9 w-9 items-center justify-center rounded-full border border-border transition-colors hover:border-border-strong"
     >
       <Sun
-        className="absolute h-4 w-4 text-primary transition-all duration-300"
+        className="absolute h-4 w-4 transition-[opacity,transform] duration-300"
         style={{
           opacity: theme === 'light' ? 1 : 0,
           transform: theme === 'light' ? 'scale(1) rotate(0deg)' : 'scale(0.5) rotate(-90deg)',
         }}
       />
       <Moon
-        className="absolute h-4 w-4 text-secondary transition-all duration-300"
+        className="absolute h-4 w-4 transition-[opacity,transform] duration-300"
         style={{
           opacity: theme === 'dark' ? 1 : 0,
           transform: theme === 'dark' ? 'scale(1) rotate(0deg)' : 'scale(0.5) rotate(90deg)',

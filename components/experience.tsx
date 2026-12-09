@@ -1,40 +1,64 @@
-import type { Translations } from '@/lib/i18n/translations'
+import { Plus } from 'lucide-react'
+import { formatDurationSince } from '@/lib/duration'
+import type { Language, Translations } from '@/lib/i18n/translations'
 import { SectionHeading } from './section-heading'
 
 const COMPANIES = [
   'KuantoKusta',
   'ITSector',
-  'EVOKE IT — Innovation Studio',
-  'Tagcoders — Software Development Company',
+  'EVOKE IT - Innovation Studio',
+  'Tagcoders - Software Development Company',
   'Bliss Applications',
   'Cognyte',
   'Maxtrack',
   'BOM',
 ]
 
-export function Experience({ t }: { t: Translations['experience'] }) {
+export function Experience({ t, language }: { t: Translations['experience']; language: Language }) {
   return (
-    <section id="experiencia" className="relative py-28">
-      <div className="mx-auto max-w-5xl px-6">
-        <SectionHeading index="04" label={t.headingLabel} title={t.headingTitle} />
+    <section id="experiencia" className="py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <SectionHeading title={t.headingTitle} />
 
-        <div className="relative ml-3 space-y-10 border-l border-border pl-8">
+        <div className="reveal mt-12 border-b border-border">
           {t.roles.map((item, index) => (
-            <div key={`${COMPANIES[index]}-${item.period}`} className="relative">
-              <span className="absolute -left-9.25 top-1.5 h-2.5 w-2.5 rounded-full bg-primary shadow-[0_0_0_4px_var(--glow-a)]" />
-              <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <p className="font-mono text-xs uppercase tracking-widest text-primary">
+            <details
+              key={`${COMPANIES[index]}-${item.period}`}
+              open={index === 0}
+              className="group border-t border-border"
+            >
+              <summary className="grid cursor-pointer grid-cols-[1fr_auto] gap-x-6 gap-y-1 py-6 sm:grid-cols-[13rem_1fr_auto]">
+                <span className="col-span-2 font-mono text-xs text-muted-foreground sm:col-span-1 sm:pt-1.5">
                   {item.period}
+                  <span className="mt-0.5 block">
+                    {item.startDate ? formatDurationSince(item.startDate, language) : item.duration}
+                  </span>
+                </span>
+                <span>
+                  <span className="block text-lg font-semibold tracking-tight transition-colors group-hover:text-primary">
+                    {item.role}
+                  </span>
+                  <span className="block text-sm text-muted-foreground">{COMPANIES[index]}</span>
+                </span>
+                <span className="flex h-8 w-8 items-center justify-center self-start rounded-full border border-border transition-colors group-hover:border-border-strong">
+                  <Plus
+                    aria-hidden
+                    className="details-icon h-4 w-4 transition-transform duration-300"
+                  />
+                </span>
+              </summary>
+
+              <div className="pb-8 sm:pl-[calc(13rem+1.5rem)]">
+                <ul className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-xs text-muted-foreground">
+                  {item.meta.split(' · ').map((part) => (
+                    <li key={part}>{part}</li>
+                  ))}
+                </ul>
+                <p className="mt-4 max-w-[65ch] text-sm leading-6 whitespace-pre-line text-muted-foreground">
+                  {item.description}
                 </p>
-                <span className="font-mono text-xs text-muted-foreground">· {item.duration}</span>
               </div>
-              <h3 className="mt-1 text-lg font-semibold">{item.role}</h3>
-              <p className="text-sm text-muted-foreground">{COMPANIES[index]}</p>
-              <p className="mt-0.5 font-mono text-xs text-muted-foreground">{item.meta}</p>
-              <p className="mt-3 max-w-2xl whitespace-pre-line text-sm leading-6 text-muted-foreground">
-                {item.description}
-              </p>
-            </div>
+            </details>
           ))}
         </div>
       </div>

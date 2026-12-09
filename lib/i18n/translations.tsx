@@ -17,7 +17,7 @@ const pt = {
       { href: '#contacto', label: 'Contacto' },
       { href: '/cv', label: 'CV' },
     ],
-    cta: 'Vamos conversar',
+    cta: 'Fale comigo',
     openMenu: 'Abrir menu',
     closeMenu: 'Fechar menu',
     ariaLabel: 'Navegação principal',
@@ -27,23 +27,12 @@ const pt = {
   skipToContent: 'Saltar para o conteúdo',
   hero: {
     availability: 'Aberto a oportunidades remotas',
-    role: 'Senior Frontend Developer · React · Next.js · TypeScript · React Native',
-    location: 'Albergaria-a-Velha, Portugal · Remoto na Europa e no Brasil',
     titleLine1: 'Eu crio interfaces',
     titleLine2: 'rápidas, sólidas e escaláveis.',
-    intro: (
-      <>
-        Sou <Highlight>Mauricio Girardi</Highlight>, desenvolvedor front-end sénior. Construo
-        interfaces web robustas com <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> e{' '}
-        <Highlight>TypeScript</Highlight> — de um design system bancário com 90+ componentes a um
-        marketplace com milhões de acessos, com foco em performance, SEO e acessibilidade.
-      </>
-    ),
+    summary:
+      'Desenvolvedor front-end sénior em Portugal. Há mais de 7 anos construo produtos web com React, Next.js e TypeScript.',
     ctaPrimary: 'Ver projetos',
     ctaSecondary: 'Fale comigo',
-    githubLabel: 'GitHub',
-    linkedinLabel: 'LinkedIn',
-    emailLabel: 'E-mail',
     stats: {
       experienceLabel: 'Experiência',
       experienceValue: '7+ anos',
@@ -51,12 +40,9 @@ const pt = {
       projectsValue: '90+',
       trafficLabel: 'Acessos no marketplace',
       trafficValue: 'Milhões',
-      stackLabel: 'Stack',
-      stackValue: 'React / Next.js / TypeScript',
     },
   },
   about: {
-    headingLabel: 'Quem sou eu',
     headingTitle: 'Sobre mim',
     paragraph1: (
       <>
@@ -85,7 +71,6 @@ const pt = {
     ],
   },
   stack: {
-    headingLabel: 'Ecossistema',
     headingTitle: 'Tecnologias que eu domino',
     groups: [
       {
@@ -127,10 +112,9 @@ const pt = {
     ],
   },
   projects: {
-    headingLabel: 'Portfólio',
     headingTitle: 'Projetos selecionados',
     ndaLabel: 'NDA',
-    ndaTitle: 'Projeto corporativo — código sob confidencialidade',
+    ndaTitle: 'Projeto corporativo, código sob confidencialidade',
     repoLabel: 'Código aberto',
     repoTitle: 'Ver repositório no GitHub',
     items: [
@@ -143,7 +127,7 @@ const pt = {
         repoUrl: undefined,
       },
       {
-        title: 'Case Study — Este Portfólio (Open Source)',
+        title: 'Case study: este portfólio (open source)',
         metric: '~187KB → ~176KB de JS',
         description:
           'Reescrevi a resolução de idioma para rodar no servidor (React Server Components) em vez de Context no cliente, reduzindo o JS enviado na home de ~187KB para ~176KB (gzip, medido com next build). Também adicionei suite de testes com Vitest/Testing Library, pipeline de CI no GitHub Actions (lint, typecheck, testes e build) e ajustes de acessibilidade (skip link, aria-expanded no menu mobile, navegação por teclado).',
@@ -151,7 +135,7 @@ const pt = {
         repoUrl: 'https://github.com/mauriciogirardi/portfolio-mauricio-girardi',
       },
       {
-        title: 'Design System — Sistema Bancário',
+        title: 'Design system bancário',
         metric: '90+ componentes · 5 equipas · 5 produtos',
         description:
           'Criação e evolução do design system de uma aplicação bancária: mais de 90 componentes usados por 5 equipas em 5 produtos, com consistência visual e escalabilidade. Desenvolvi o formulário de questionário de investimentos, com foco em usabilidade e validação de dados.',
@@ -185,19 +169,19 @@ const pt = {
     ],
   },
   experience: {
-    headingLabel: 'Trajetória',
     headingTitle: 'Experiência profissional',
     roles: [
       {
-        period: 'Set 2026 — Atual',
-        duration: '3 meses',
+        period: 'Set 2026 - Atual',
+        // Duration is computed at render time from this date (YYYY-MM).
+        startDate: '2026-09',
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remoto',
         description:
           'Desenvolvimento de interfaces orientadas ao utilizador para uma plataforma de comparação de preços e marketplace com milhões de acessos, com foco em performance web, acessibilidade e SEO.\n• Aplicações React e Next.js, com estratégias de renderização SSR/SSG conforme o contexto\n• Arquitetura de componentes reutilizáveis para consistência e escalabilidade\n• Integração com APIs e robustez da comunicação frontend–backend\nTech: React, Next.js, TypeScript, JavaScript, HTML5, CSS3',
       },
       {
-        period: 'Mai 2024 — Set 2026',
+        period: 'Mai 2024 - Set 2026',
         duration: '2 anos e 4 meses',
         role: 'Frontend Developer',
         meta: 'Full-time · Aveiro, Portugal · Remoto',
@@ -205,7 +189,7 @@ const pt = {
           'Desenvolvimento frontend de um sistema bancário, com responsabilidade pelo design system.\n• Criação e evolução do design system: mais de 90 componentes usados por 5 equipas em 5 produtos\n• Arquitetura de micro-frontends (MFE) com React e TypeScript\n• Também fiz trabalhos com React Native\n• Investigação, planeamento, code review e pair programming\nTech: React, TypeScript, React Native, Styled Components, Jest, Scrum, Micro-frontends',
       },
       {
-        period: 'Mar 2024 — Mai 2024',
+        period: 'Mar 2024 - Mai 2024',
         duration: '3 meses',
         role: 'Frontend Developer',
         meta: 'Full-time · Portugal · Presencial',
@@ -213,7 +197,7 @@ const pt = {
           'Desenvolvimento de jogos retro e soluções interativas para eventos com a Play Machine: gamificação, experiências fotográficas dinâmicas e integrações para eventos ao vivo, para aumentar o envolvimento do público e a interação com as marcas.\nTech: JavaScript, HTML, CSS, Node.js, APIs (comunicação hardware–software)',
       },
       {
-        period: 'Dez 2023 — Mai 2024',
+        period: 'Dez 2023 - Mai 2024',
         duration: '6 meses · Freelance',
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remoto',
@@ -221,7 +205,7 @@ const pt = {
           'Trabalho freelance de frontend em sistemas de eventos e numa plataforma de ensino: novas funcionalidades, atualizações de layout, melhorias de responsividade e correção de bugs. Otimização do carregamento de imagens e vídeos na plataforma de ensino.\nTech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
       },
       {
-        period: 'Jun 2023 — Jan 2024',
+        period: 'Jun 2023 - Jan 2024',
         duration: '8 meses',
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remoto',
@@ -229,7 +213,7 @@ const pt = {
           'Trabalho numa equipa de 12 pessoas a entregar uma plataforma de e-commerce para uma marca de luxo.\n• Novas funcionalidades a partir de especificações de design\n• Testes unitários e apoio à equipa de QA\n• Code review e correção de bugs\nTech: React, Next.js, TypeScript, Styled Components, REST APIs, Jest/React Testing Library, Scrum',
       },
       {
-        period: 'Nov 2021 — Mai 2023',
+        period: 'Nov 2021 - Mai 2023',
         duration: '1 ano e 7 meses',
         role: 'Frontend Developer',
         meta: 'Full-time · Florianópolis, SC, Brasil · Remoto',
@@ -237,7 +221,7 @@ const pt = {
           'Desenvolvimento frontend de um sistema para forças de segurança, construído com React.\n• Responsabilidade por um módulo do sistema de ponta a ponta: análise, planeamento, design e desenvolvimento\n• Criação da suite de testes automatizados (unitários e end-to-end)\n• Code review e pair programming\nTech: React, TypeScript, Redux, Styled Components, Material UI, Tailwind CSS, Jest, Cypress, REST APIs, GitLab',
       },
       {
-        period: 'Mar 2021 — Out 2021',
+        period: 'Mar 2021 - Out 2021',
         duration: '8 meses',
         role: 'Frontend Developer',
         meta: 'Full-time · Remoto',
@@ -245,7 +229,7 @@ const pt = {
           'Desenvolvimento frontend para produtos de rastreamento de veículos.\n• Responsabilidade por um módulo do sistema: análise, planeamento, design e desenvolvimento\n• Criação de testes automatizados; code review e pair programming\nTech: React, JavaScript, Redux, Material UI, Tailwind CSS, Jest, Cypress, REST APIs',
       },
       {
-        period: 'Jan 2020 — Jun 2020',
+        period: 'Jan 2020 - Jun 2020',
         duration: '6 meses',
         role: 'Frontend Developer',
         meta: 'Part-time · Jaraguá do Sul, SC, Brasil · Presencial',
@@ -255,9 +239,10 @@ const pt = {
     ],
   },
   testimonials: {
-    headingLabel: 'Recomendações',
     headingTitle: 'O que dizem sobre o meu trabalho',
     sourceLabel: 'Recomendação no LinkedIn',
+    previous: 'Recomendação anterior',
+    next: 'Próxima recomendação',
     items: [
       {
         quote:
@@ -286,12 +271,10 @@ const pt = {
     ],
   },
   contact: {
-    headingLabel: 'Próximo passo',
     headingTitle: 'Vamos construir algo juntos?',
     heading2: 'Aberto a oportunidades remotas na Europa e no Brasil e a consultorias técnicas.',
     paragraph:
-      'Baseado em Albergaria-a-Velha, Aveiro, Portugal. Fala comigo diretamente por e-mail ou pelas redes abaixo — normalmente respondo em até 1 dia útil.',
-    cta: 'Enviar um e-mail',
+      'Baseado em Albergaria-a-Velha, Aveiro, Portugal. Fala comigo diretamente por e-mail ou pelas redes abaixo. Normalmente respondo em até 1 dia útil.',
     channelLabels: ['E-mail', 'LinkedIn', 'GitHub'],
   },
   footer: {
@@ -315,7 +298,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Porto, Portugal',
-        period: 'Set 2026 — Atual',
+        period: 'Set 2026 - Atual',
         bullets: [
           'Desenvolvimento de interfaces orientadas ao utilizador para uma plataforma de comparação de preços e marketplace com milhões de acessos, com foco em performance web, acessibilidade e SEO.',
           'Aplicações React e Next.js, com estratégias de renderização SSR/SSG conforme o contexto',
@@ -327,7 +310,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Aveiro, Portugal',
-        period: 'Mai 2024 — Set 2026',
+        period: 'Mai 2024 - Set 2026',
         bullets: [
           'Desenvolvimento frontend de um sistema bancário, com responsabilidade pelo design system.',
           'Criação e evolução do design system: mais de 90 componentes usados por 5 equipas em 5 produtos',
@@ -340,7 +323,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Portugal',
-        period: 'Mar 2024 — Mai 2024',
+        period: 'Mar 2024 - Mai 2024',
         bullets: [
           'Desenvolvimento de jogos retro e soluções interativas para eventos com a Play Machine: gamificação, experiências fotográficas dinâmicas e integrações para eventos ao vivo, para aumentar o envolvimento do público e a interação com as marcas.',
           'Tech: JavaScript, HTML, CSS, Node.js, APIs (comunicação hardware–software)',
@@ -349,7 +332,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end (Freelance)',
         location: 'Portugal · Remoto',
-        period: 'Dez 2023 — Mai 2024',
+        period: 'Dez 2023 - Mai 2024',
         bullets: [
           'Trabalho freelance de frontend em sistemas de eventos e numa plataforma de ensino: novas funcionalidades, atualizações de layout, melhorias de responsividade e correção de bugs. Otimização do carregamento de imagens e vídeos na plataforma de ensino.',
           'Tech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
@@ -358,7 +341,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Porto, Portugal',
-        period: 'Jun 2023 — Jan 2024',
+        period: 'Jun 2023 - Jan 2024',
         bullets: [
           'Trabalho numa equipa de 12 pessoas a entregar uma plataforma de e-commerce para uma marca de luxo.',
           'Novas funcionalidades a partir de especificações de design',
@@ -370,7 +353,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Florianópolis, SC, Brasil · Remoto',
-        period: 'Nov 2021 — Mai 2023',
+        period: 'Nov 2021 - Mai 2023',
         bullets: [
           'Desenvolvimento frontend de um sistema para forças de segurança, construído com React.',
           'Responsabilidade por um módulo do sistema de ponta a ponta: análise, planeamento, design e desenvolvimento',
@@ -382,7 +365,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Remoto',
-        period: 'Mar 2021 — Out 2021',
+        period: 'Mar 2021 - Out 2021',
         bullets: [
           'Desenvolvimento frontend para produtos de rastreamento de veículos.',
           'Responsabilidade por um módulo do sistema: análise, planeamento, design e desenvolvimento',
@@ -393,7 +376,7 @@ const pt = {
       {
         role: 'Desenvolvedor Front-end',
         location: 'Jaraguá do Sul, SC, Brasil · Presencial',
-        period: 'Jan 2020 — Jun 2020',
+        period: 'Jan 2020 - Jun 2020',
         bullets: [
           'Landing page institucional com simulador de empréstimos para clientes de microcrédito consultarem informações e simularem contratações. Responsável pelo desenvolvimento e manutenção de SPAs em React.js.',
           'Tech: React, JavaScript, HTML5, CSS3, Git/GitHub',
@@ -442,7 +425,7 @@ const en: typeof pt = {
       { href: '#contacto', label: 'Contact' },
       { href: '/cv', label: 'CV' },
     ],
-    cta: "Let's talk",
+    cta: 'Contact me',
     openMenu: 'Open menu',
     closeMenu: 'Close menu',
     ariaLabel: 'Main navigation',
@@ -452,23 +435,12 @@ const en: typeof pt = {
   skipToContent: 'Skip to content',
   hero: {
     availability: 'Open to remote opportunities',
-    role: 'Senior Frontend Developer · React · Next.js · TypeScript · React Native',
-    location: 'Albergaria-a-Velha, Portugal · Remote across Europe and Brazil',
     titleLine1: 'I build interfaces',
     titleLine2: 'fast, robust and scalable.',
-    intro: (
-      <>
-        I'm <Highlight>Mauricio Girardi</Highlight>, a senior front-end developer. I build robust
-        web interfaces with <Highlight>React</Highlight>, <Highlight>Next.js</Highlight> and{' '}
-        <Highlight>TypeScript</Highlight> — from a 90+ component banking design system to a
-        marketplace with millions of visits, focused on performance, SEO and accessibility.
-      </>
-    ),
+    summary:
+      "Senior front-end developer based in Portugal. For 7+ years I've built web products with React, Next.js and TypeScript.",
     ctaPrimary: 'View projects',
     ctaSecondary: 'Contact me',
-    githubLabel: 'GitHub',
-    linkedinLabel: 'LinkedIn',
-    emailLabel: 'Email',
     stats: {
       experienceLabel: 'Experience',
       experienceValue: '7+ years',
@@ -476,12 +448,9 @@ const en: typeof pt = {
       projectsValue: '90+',
       trafficLabel: 'Marketplace visits',
       trafficValue: 'Millions',
-      stackLabel: 'Stack',
-      stackValue: 'React / Next.js / TypeScript',
     },
   },
   about: {
-    headingLabel: 'Who I am',
     headingTitle: 'About me',
     paragraph1: (
       <>
@@ -510,7 +479,6 @@ const en: typeof pt = {
     ],
   },
   stack: {
-    headingLabel: 'Ecosystem',
     headingTitle: 'Technologies I work with',
     groups: [
       {
@@ -538,10 +506,9 @@ const en: typeof pt = {
     ],
   },
   projects: {
-    headingLabel: 'Portfolio',
     headingTitle: 'Selected projects',
     ndaLabel: 'NDA',
-    ndaTitle: 'Corporate project — code under NDA',
+    ndaTitle: 'Corporate project, code under NDA',
     repoLabel: 'Open source',
     repoTitle: 'View repository on GitHub',
     items: [
@@ -554,7 +521,7 @@ const en: typeof pt = {
         repoUrl: undefined,
       },
       {
-        title: 'Case Study — This Portfolio (Open Source)',
+        title: 'Case study: this portfolio (open source)',
         metric: '~187KB → ~176KB of JS',
         description:
           'Rewrote language resolution to run on the server (React Server Components) instead of client-side Context, cutting the JS shipped on the homepage from ~187KB to ~176KB (gzip, measured with next build). Also added a Vitest/Testing Library test suite, a GitHub Actions CI pipeline (lint, typecheck, tests and build) and accessibility fixes (skip link, aria-expanded on the mobile menu, keyboard navigation).',
@@ -562,7 +529,7 @@ const en: typeof pt = {
         repoUrl: 'https://github.com/mauriciogirardi/portfolio-mauricio-girardi',
       },
       {
-        title: 'Design System — Banking System',
+        title: 'Banking design system',
         metric: '90+ components · 5 teams · 5 products',
         description:
           'Creation and evolution of the design system for a banking application: 90+ components used by 5 teams across 5 products, ensuring visual consistency and scalability. I built the investment questionnaire form, focused on usability and data validation.',
@@ -596,19 +563,19 @@ const en: typeof pt = {
     ],
   },
   experience: {
-    headingLabel: 'Journey',
     headingTitle: 'Professional experience',
     roles: [
       {
-        period: 'Sep 2026 — Present',
-        duration: '3 months',
+        period: 'Sep 2026 - Present',
+        // Duration is computed at render time from this date (YYYY-MM).
+        startDate: '2026-09',
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remote',
         description:
           'Building user-facing interfaces for a price-comparison platform and marketplace with millions of visits, with a focus on web performance, accessibility and SEO.\n• React and Next.js applications, choosing SSR/SSG rendering strategies per context\n• Reusable component architecture for consistency and scalability\n• API integration and frontend–backend communication robustness\nTech: React, Next.js, TypeScript, JavaScript, HTML5, CSS3',
       },
       {
-        period: 'May 2024 — Sep 2026',
+        period: 'May 2024 - Sep 2026',
         duration: '2 years and 4 months',
         role: 'Frontend Developer',
         meta: 'Full-time · Aveiro, Portugal · Remote',
@@ -616,7 +583,7 @@ const en: typeof pt = {
           'Frontend development of a banking system, with ownership of the design system.\n• Built and evolved the design system: 90+ components used by 5 teams across 5 products\n• Micro-frontend (MFE) architecture with React and TypeScript\n• Also contributed to React Native work\n• Research, planning, code review and pair programming\nTech: React, TypeScript, React Native, Styled Components, Jest, Scrum, Micro-frontends',
       },
       {
-        period: 'Mar 2024 — May 2024',
+        period: 'Mar 2024 - May 2024',
         duration: '3 months',
         role: 'Frontend Developer',
         meta: 'Full-time · Portugal · On-site',
@@ -624,7 +591,7 @@ const en: typeof pt = {
           'Developed retro games and interactive event solutions with the Play Machine: gamification, dynamic photo experiences and live-event integrations to increase audience engagement and brand interaction.\nTech: JavaScript, HTML, CSS, Node.js, APIs (hardware–software communication)',
       },
       {
-        period: 'Dec 2023 — May 2024',
+        period: 'Dec 2023 - May 2024',
         duration: '6 months · Freelance',
         role: 'Frontend Developer',
         meta: 'Freelance · Portugal · Remote',
@@ -632,7 +599,7 @@ const en: typeof pt = {
           'Freelance frontend work on event systems and a teaching platform: new features, layout updates, responsiveness improvements and bug fixing. Optimized image and video loading on the teaching platform.\nTech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
       },
       {
-        period: 'Jun 2023 — Jan 2024',
+        period: 'Jun 2023 - Jan 2024',
         duration: '8 months',
         role: 'Frontend Developer',
         meta: 'Full-time · Porto, Portugal · Remote',
@@ -640,7 +607,7 @@ const en: typeof pt = {
           'Worked in a 12-person team delivering an e-commerce platform for a luxury brand.\n• New features based on design specifications\n• Unit tests and support to the QA team\n• Code review and bug fixing\nTech: React, Next.js, TypeScript, Styled Components, REST APIs, Jest/React Testing Library, Scrum',
       },
       {
-        period: 'Nov 2021 — May 2023',
+        period: 'Nov 2021 - May 2023',
         duration: '1 year and 7 months',
         role: 'Frontend Developer',
         meta: 'Full-time · Florianópolis, SC, Brazil · Remote',
@@ -648,7 +615,7 @@ const en: typeof pt = {
           'Frontend development of a system for law-enforcement use, built with React.\n• Owned a system module end to end: analysis, planning, design and development\n• Created the automated test suite (unit and end-to-end)\n• Code review and pair programming\nTech: React, TypeScript, Redux, Styled Components, Material UI, Tailwind CSS, Jest, Cypress, REST APIs, GitLab',
       },
       {
-        period: 'Mar 2021 — Oct 2021',
+        period: 'Mar 2021 - Oct 2021',
         duration: '8 months',
         role: 'Frontend Developer',
         meta: 'Full-time · Remote',
@@ -656,7 +623,7 @@ const en: typeof pt = {
           'Frontend development for vehicle-tracking products.\n• Owned a system module: analysis, planning, design and development\n• Created automated tests; code review and pair programming\nTech: React, JavaScript, Redux, Material UI, Tailwind CSS, Jest, Cypress, REST APIs',
       },
       {
-        period: 'Jan 2020 — Jun 2020',
+        period: 'Jan 2020 - Jun 2020',
         duration: '6 months',
         role: 'Frontend Developer',
         meta: 'Part-time · Jaraguá do Sul, SC, Brazil · On-site',
@@ -666,9 +633,10 @@ const en: typeof pt = {
     ],
   },
   testimonials: {
-    headingLabel: 'Recommendations',
     headingTitle: 'What people say about my work',
     sourceLabel: 'LinkedIn recommendation',
+    previous: 'Previous recommendation',
+    next: 'Next recommendation',
     items: [
       {
         quote:
@@ -697,12 +665,10 @@ const en: typeof pt = {
     ],
   },
   contact: {
-    headingLabel: 'Next step',
     headingTitle: "Let's build something together?",
     heading2: 'Open to remote opportunities in Europe and Brazil, and to technical consulting.',
     paragraph:
-      'Based in Albergaria-a-Velha, Aveiro, Portugal. Reach out directly by email or through the channels below — I usually reply within 1 business day.',
-    cta: 'Send an email',
+      'Based in Albergaria-a-Velha, Aveiro, Portugal. Reach out directly by email or through the channels below. I usually reply within 1 business day.',
     channelLabels: ['Email', 'LinkedIn', 'GitHub'],
   },
   footer: {
@@ -726,7 +692,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Porto, Portugal',
-        period: 'Sep 2026 — Present',
+        period: 'Sep 2026 - Present',
         bullets: [
           'Building user-facing interfaces for a price-comparison platform and marketplace with millions of visits, with a focus on web performance, accessibility and SEO.',
           'React and Next.js applications, choosing SSR/SSG rendering strategies per context',
@@ -738,7 +704,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Aveiro, Portugal',
-        period: 'May 2024 — Sep 2026',
+        period: 'May 2024 - Sep 2026',
         bullets: [
           'Frontend development of a banking system, with ownership of the design system.',
           'Built and evolved the design system: 90+ components used by 5 teams across 5 products',
@@ -751,7 +717,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Portugal',
-        period: 'Mar 2024 — May 2024',
+        period: 'Mar 2024 - May 2024',
         bullets: [
           'Developed retro games and interactive event solutions with the Play Machine: gamification, dynamic photo experiences and live-event integrations to increase audience engagement and brand interaction.',
           'Tech: JavaScript, HTML, CSS, Node.js, APIs (hardware–software communication)',
@@ -760,7 +726,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer (Freelance)',
         location: 'Portugal · Remote',
-        period: 'Dec 2023 — May 2024',
+        period: 'Dec 2023 - May 2024',
         bullets: [
           'Freelance frontend work on event systems and a teaching platform: new features, layout updates, responsiveness improvements and bug fixing. Optimized image and video loading on the teaching platform.',
           'Tech: React, Next.js, TypeScript, Tailwind CSS, Vitest',
@@ -769,7 +735,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Porto, Portugal',
-        period: 'Jun 2023 — Jan 2024',
+        period: 'Jun 2023 - Jan 2024',
         bullets: [
           'Worked in a 12-person team delivering an e-commerce platform for a luxury brand.',
           'New features based on design specifications',
@@ -781,7 +747,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Florianópolis, SC, Brazil · Remote',
-        period: 'Nov 2021 — May 2023',
+        period: 'Nov 2021 - May 2023',
         bullets: [
           'Frontend development of a system for law-enforcement use, built with React.',
           'Owned a system module end to end: analysis, planning, design and development',
@@ -793,7 +759,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Remote',
-        period: 'Mar 2021 — Oct 2021',
+        period: 'Mar 2021 - Oct 2021',
         bullets: [
           'Frontend development for vehicle-tracking products.',
           'Owned a system module: analysis, planning, design and development',
@@ -804,7 +770,7 @@ const en: typeof pt = {
       {
         role: 'Front-end Developer',
         location: 'Jaraguá do Sul, SC, Brazil · On-site',
-        period: 'Jan 2020 — Jun 2020',
+        period: 'Jan 2020 - Jun 2020',
         bullets: [
           'Corporate landing page with a loan simulator for microcredit clients to check information and simulate loan applications. Responsible for developing and maintaining SPAs in React.js.',
           'Tech: React, JavaScript, HTML5, CSS3, Git/GitHub',

@@ -1,5 +1,4 @@
 import { About } from '@/components/about'
-import { BackgroundGrid } from '@/components/background-grid'
 import { Contact } from '@/components/contact'
 import { Experience } from '@/components/experience'
 import { Footer } from '@/components/footer'
@@ -16,11 +15,10 @@ export default async function Home() {
   const t = translations[language]
 
   return (
-    <div className="relative flex flex-1 flex-col overflow-x-hidden">
-      <BackgroundGrid />
+    <div className="relative flex flex-1 flex-col overflow-x-clip">
       <a
         href="#main-content"
-        className="fixed left-4 top-4 z-[100] -translate-y-24 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-transform focus-visible:translate-y-0"
+        className="fixed left-4 top-4 -translate-y-24 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-transform focus-visible:translate-y-0 z-50"
       >
         {t.skipToContent}
       </a>
@@ -35,7 +33,7 @@ export default async function Home() {
         <About t={t.about} />
         <Stack t={t.stack} />
         <Projects t={t.projects} />
-        <Experience t={t.experience} />
+        <Experience t={t.experience} language={language} />
         <Testimonials t={t.testimonials} />
         <Contact t={t.contact} />
       </main>

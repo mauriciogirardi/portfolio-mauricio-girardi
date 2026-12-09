@@ -23,11 +23,15 @@ export function LanguageToggle({ label, language }: { label: string; language: L
       type="button"
       onClick={toggle}
       aria-label={label}
-      className="flex h-9 items-center gap-1 rounded-full border border-card-border bg-card px-3 font-mono text-xs transition-colors hover:border-primary/50"
+      className="flex h-9 items-center gap-1 rounded-full border border-border px-3 font-mono text-xs transition-colors hover:border-border-strong"
     >
-      <span className={current === 'pt' ? 'text-primary' : 'text-muted-foreground'}>PT</span>
+      <span className={current === 'pt' ? 'text-primary font-semibold' : 'text-muted-foreground'}>
+        PT
+      </span>
       <span className="text-muted-foreground">/</span>
-      <span className={current === 'en' ? 'text-primary' : 'text-muted-foreground'}>EN</span>
+      <span className={current === 'en' ? 'text-primary font-semibold' : 'text-muted-foreground'}>
+        EN
+      </span>
     </button>
   )
 }

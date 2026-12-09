@@ -1,14 +1,11 @@
-import { ArrowUpRight, Mail } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import type { Translations } from '@/lib/i18n/translations'
 import { GithubIcon, LinkedinIcon } from './icons'
 import { SectionHeading } from './section-heading'
 
+const EMAIL = 'devmauriciogirardi@gmail.com'
+
 const CHANNELS = [
-  {
-    icon: Mail,
-    value: 'devmauriciogirardi@gmail.com',
-    href: 'mailto:devmauriciogirardi@gmail.com',
-  },
   {
     icon: LinkedinIcon,
     value: 'linkedin.com/in/mauricio-girardi',
@@ -23,52 +20,47 @@ const CHANNELS = [
 
 export function Contact({ t }: { t: Translations['contact'] }) {
   return (
-    <section id="contacto" className="relative py-28">
-      <div className="mx-auto max-w-5xl px-6">
-        <SectionHeading index="06" label={t.headingLabel} title={t.headingTitle} />
+    <section id="contacto" className="border-t border-border bg-surface py-20 md:py-28">
+      <div className="reveal mx-auto max-w-6xl px-5 sm:px-8">
+        <SectionHeading title={t.headingTitle} />
+        <p className="mt-5 max-w-[52ch] text-lg leading-relaxed text-muted-foreground">
+          {t.heading2} {t.paragraph}
+        </p>
 
-        <div className="glass relative overflow-hidden rounded-3xl p-4 sm:p-14">
-          <div
-            className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full blur-[100px]"
-            style={{ background: 'var(--glow-a)' }}
+        <a
+          href={`mailto:${EMAIL}`}
+          aria-label={`${t.channelLabels[0]}: ${EMAIL}`}
+          className="group mt-12 inline-flex max-w-full items-center gap-3 text-2xl font-semibold tracking-tight break-all sm:text-4xl lg:text-5xl"
+        >
+          <span className="underline decoration-border-strong decoration-2 underline-offset-[0.2em] transition-colors group-hover:decoration-primary">
+            {EMAIL}
+          </span>
+          <ArrowUpRight
+            aria-hidden
+            className="h-6 w-6 shrink-0 text-primary transition-transform group-hover:-translate-y-1 group-hover:translate-x-1 sm:h-9 sm:w-9"
           />
-          <div className="relative">
-            <h3 className="max-w-xl text-2xl font-semibold leading-tight sm:text-3xl">
-              {t.heading2}
-            </h3>
-            <p className="mt-3 max-w-xl text-muted-foreground">{t.paragraph}</p>
+        </a>
 
-            <a
-              href="mailto:devmauriciogirardi@gmail.com"
-              className="group mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-transform hover:-translate-y-0.5"
-            >
-              {t.cta}
-              <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
-            </a>
-
-            <div className="mt-10 grid gap-4 border-t border-border pt-8 sm:grid-cols-2 lg:grid-cols-3">
-              {CHANNELS.map(({ icon: Icon, value, href }, index) => (
-                <a
-                  key={href}
-                  href={href}
-                  target={href.startsWith('http') ? '_blank' : undefined}
-                  rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                  className="flex items-center gap-3 rounded-xl border border-transparent p-2 transition-colors hover:border-card-border"
-                >
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
-                    <Icon className="h-4 w-4" />
+        <ul className="mt-12 flex flex-wrap gap-x-10 gap-y-4">
+          {CHANNELS.map(({ icon: Icon, value, href }, index) => (
+            <li key={href}>
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-3 text-sm"
+              >
+                <Icon className="h-4 w-4 text-muted-foreground transition-colors group-hover:text-primary" />
+                <span>
+                  <span className="sr-only">{t.channelLabels[index + 1]}: </span>
+                  <span className="underline decoration-border-strong underline-offset-4 transition-colors group-hover:decoration-primary">
+                    {value}
                   </span>
-                  <span className="min-w-0">
-                    <span className="block font-mono text-xs uppercase tracking-widest text-muted-foreground">
-                      {t.channelLabels[index]}
-                    </span>
-                    <span className="block truncate text-sm">{value}</span>
-                  </span>
-                </a>
-              ))}
-            </div>
-          </div>
-        </div>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

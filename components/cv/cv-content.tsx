@@ -10,7 +10,7 @@ import { PrintButton } from './print-button'
 const EXPERIENCE_COMPANIES = [
   'KuantoKusta',
   'ITSector',
-  'EVOKE IT — Innovation Studio',
+  'EVOKE IT - Innovation Studio',
   'Tagcoders',
   'Bliss Applications',
   'Cognyte',

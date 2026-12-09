@@ -1,45 +1,49 @@
 @import "tailwindcss";
 
+/*
+ * Palette: neutral greys with a single vermilion accent, used for actions and
+ * emphasis only. Same hierarchy in both themes; no pure black or white.
+ * Radius rule: interactive controls are full pills, surfaces use rounded-xl.
+ */
 [data-theme="dark"] {
-  --background: #05070d;
-  --foreground: #e7edf7;
-  --card: rgba(255, 255, 255, 0.035);
-  --card-border: rgba(255, 255, 255, 0.09);
-  --muted-foreground: #8b96a8;
-  --primary: #22d3ee;
-  --primary-foreground: #04141a;
-  --secondary: #a78bfa;
-  --border: rgba(255, 255, 255, 0.1);
-  --grid-line: rgba(255, 255, 255, 0.05);
-  --glow-a: rgba(34, 211, 238, 0.22);
-  --glow-b: rgba(167, 139, 250, 0.18);
+  --background: #0f0f10;
+  --surface: #17171a;
+  --surface-2: #1f1f23;
+  --foreground: #ededeb;
+  --muted-foreground: #a1a1a6;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --primary: #ff6a3d;
+  --primary-foreground: #160904;
+  --primary-soft: rgba(255, 106, 61, 0.1);
+  --dot: rgba(255, 255, 255, 0.07);
 }
 
 [data-theme="light"] {
-  --background: #f4f6fb;
-  --foreground: #0b1220;
-  --card: rgba(255, 255, 255, 0.72);
-  --card-border: rgba(15, 23, 42, 0.08);
-  --muted-foreground: #566073;
-  --primary: #0891b2;
-  --primary-foreground: #f0fbff;
-  --secondary: #7c3aed;
-  --border: rgba(15, 23, 42, 0.08);
-  --grid-line: rgba(15, 23, 42, 0.05);
-  --glow-a: rgba(8, 145, 178, 0.14);
-  --glow-b: rgba(124, 58, 237, 0.12);
+  --background: #f5f5f4;
+  --surface: #fcfcfb;
+  --surface-2: #ebebe9;
+  --foreground: #141415;
+  --muted-foreground: #5c5c62;
+  --border: rgba(20, 20, 21, 0.1);
+  --border-strong: rgba(20, 20, 21, 0.22);
+  --primary: #c2410c;
+  --primary-foreground: #fff7f2;
+  --primary-soft: rgba(194, 65, 12, 0.08);
+  --dot: rgba(20, 20, 21, 0.08);
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
   --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-border: var(--card-border);
   --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-border: var(--border);
+  --color-primary-soft: var(--primary-soft);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -50,6 +54,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -65,99 +70,62 @@ body {
   color: var(--primary-foreground);
 }
 
-::-webkit-scrollbar {
-  width: 10px;
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
 }
 
-::-webkit-scrollbar-track {
-  background: transparent;
+.bg-dots {
+  background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+  background-size: 14px 14px;
 }
 
-::-webkit-scrollbar-thumb {
-  background: var(--card-border);
-  border-radius: 999px;
+.scrollbar-none {
+  scrollbar-width: none;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: var(--muted-foreground);
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
 }
 
-.bg-grid {
-  background-image:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 64px 64px;
+/* Experience accordion: hide the native marker, rotate our icon when open. */
+details > summary {
+  list-style: none;
 }
 
-.bg-radial-fade {
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 40%, transparent 100%);
-  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, black 40%, transparent 100%);
+details > summary::-webkit-details-marker {
+  display: none;
 }
 
-.text-gradient {
-  background: linear-gradient(120deg, var(--primary), var(--secondary));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+details[open] .details-icon {
+  transform: rotate(45deg);
 }
 
-.glass {
-  background: var(--card);
-  border: 1px solid var(--card-border);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
-@keyframes float {
-  0%,
-  100% {
+/* Motion: hero enters in reading order; sections settle in as they scroll into view. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+  to {
+    opacity: 1;
     transform: translate3d(0, 0, 0);
   }
-  50% {
-    transform: translate3d(0, -18px, 0);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter {
+    animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: calc(var(--i, 0) * 90ms);
   }
-}
 
-@keyframes float-slow {
-  0%,
-  100% {
-    transform: translate3d(0, 0, 0) scale(1);
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
   }
-  50% {
-    transform: translate3d(0, 24px, 0) scale(1.05);
-  }
-}
-
-@keyframes pulse-glow {
-  0%,
-  100% {
-    opacity: 0.6;
-  }
-  50% {
-    opacity: 1;
-  }
-}
-
-@keyframes spin-slow {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.animate-float {
-  animation: float 7s ease-in-out infinite;
-}
-
-.animate-float-slow {
-  animation: float-slow 12s ease-in-out infinite;
-}
-
-.animate-pulse-glow {
-  animation: pulse-glow 2.4s ease-in-out infinite;
-}
-
-.animate-spin-slow {
-  animation: spin-slow 14s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -166,6 +134,7 @@ body {
   *::after {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
 }
@@ -173,13 +142,11 @@ body {
 @media print {
   :root {
     --background: #ffffff;
-    --foreground: #0b1220;
-    --card: #ffffff;
-    --card-border: #e2e8f0;
-    --muted-foreground: #475569;
-    --primary: #0e7490;
-    --secondary: #6d28d9;
-    --border: #e2e8f0;
+    --surface: #ffffff;
+    --foreground: #141415;
+    --muted-foreground: #4a4a4f;
+    --primary: #b23a0a;
+    --border: #e4e4e2;
   }
 
   .no-print {

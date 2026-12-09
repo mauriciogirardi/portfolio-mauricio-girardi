@@ -1,103 +1,91 @@
-import { ArrowRight, Mail } from 'lucide-react'
+import { ArrowRight } from 'lucide-react'
+import Image from 'next/image'
+import type { CSSProperties } from 'react'
 import type { Translations } from '@/lib/i18n/translations'
-import { GithubIcon, LinkedinIcon } from './icons'
+
+const PORTRAIT_URL =
+  'https://avatars.githubusercontent.com/u/51093343?s=800&u=b78f0963c1b7045559d46f7b11ec83904c7d4e31&v=4'
+
+const order = (i: number) => ({ '--i': i }) as CSSProperties
 
 export function Hero({ t }: { t: Translations['hero'] }) {
   return (
-    <section id="top" className="relative flex min-h-screen items-center pt-28">
-      <div className="mx-auto grid w-full max-w-5xl gap-10 px-6">
-        <div className="flex items-center gap-2">
-          <span className="relative flex h-2 w-2">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
-          </span>
-          <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">
+    <section id="top" className="relative">
+      <div className="mx-auto grid min-h-[88dvh] max-w-6xl items-center gap-12 px-5 pt-24 pb-16 sm:px-8 md:grid-cols-12 md:gap-8">
+        <div className="md:col-span-8">
+          {/* Real state, not decoration: the one status indicator on the page. */}
+          <p
+            className="enter flex items-center gap-2 text-sm text-muted-foreground"
+            style={order(0)}
+          >
+            <span aria-hidden className="h-2 w-2 rounded-full bg-primary" />
             {t.availability}
           </p>
-        </div>
 
-        <h1 className="text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-          {t.titleLine1}
-          <br />
-          <span className="text-gradient">{t.titleLine2}</span>
-        </h1>
-
-        <div>
-          <p className="font-mono text-sm text-primary">{t.role}</p>
-          <p className="mt-1 font-mono text-xs text-muted-foreground">{t.location}</p>
-        </div>
-
-        <p className="max-w-2xl text-lg leading-8 text-muted-foreground">{t.intro}</p>
-
-        <div className="flex flex-wrap items-center gap-4">
-          <a
-            href="#projetos"
-            className="group flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-transform hover:-translate-y-0.5"
+          <h1
+            className="enter mt-6 text-4xl font-semibold leading-[1.05] tracking-tighter sm:text-5xl lg:text-[3.6rem]"
+            style={order(1)}
           >
-            {t.ctaPrimary}
-            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-          </a>
-          <a
-            href="#contacto"
-            className="rounded-full border border-card-border px-6 py-3 text-sm font-medium transition-colors hover:border-primary/50"
-          >
-            {t.ctaSecondary}
-          </a>
+            {t.titleLine1} <span className="text-muted-foreground lg:block">{t.titleLine2}</span>
+          </h1>
 
-          <div className="ml-auto flex items-center gap-3 sm:ml-4">
+          <p
+            className="enter mt-6 max-w-[46ch] text-lg leading-relaxed text-muted-foreground"
+            style={order(2)}
+          >
+            {t.summary}
+          </p>
+
+          <div className="enter mt-9 flex flex-wrap items-center gap-3" style={order(3)}>
             <a
-              href="https://github.com/mauriciogirardi"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={t.githubLabel}
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground"
+              href="#projetos"
+              className="group inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-medium whitespace-nowrap text-primary-foreground transition-transform hover:-translate-y-px active:scale-[0.98]"
             >
-              <GithubIcon className="h-4 w-4" />
+              {t.ctaPrimary}
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
-              href="https://www.linkedin.com/in/mauricio-girardi/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={t.linkedinLabel}
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground"
+              href="#contacto"
+              className="inline-flex items-center rounded-full border border-border-strong px-6 py-3 text-sm font-medium whitespace-nowrap transition-colors hover:bg-surface-2 active:scale-[0.98]"
             >
-              <LinkedinIcon className="h-4 w-4" />
-            </a>
-            <a
-              href="mailto:devmauriciogirardi@gmail.com"
-              aria-label={t.emailLabel}
-              className="flex h-10 w-10 items-center justify-center rounded-full border border-card-border text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground"
-            >
-              <Mail className="h-4 w-4" />
+              {t.ctaSecondary}
             </a>
           </div>
         </div>
 
-        <dl className="mt-6 grid max-w-3xl grid-cols-2 md:grid-cols-4 gap-6 border-t border-border pt-6">
-          <div>
-            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-              {t.stats.experienceLabel}
-            </dt>
-            <dd className="mt-1 text-2xl font-semibold">{t.stats.experienceValue}</dd>
+        <div className="enter md:col-span-4" style={order(2)}>
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden rounded-xl bg-surface-2 md:ml-auto md:mr-0 md:max-w-none">
+            <Image
+              src={PORTRAIT_URL}
+              alt="Mauricio Girardi"
+              fill
+              priority
+              sizes="(min-width: 768px) 360px, 320px"
+              className="object-cover"
+            />
           </div>
-          <div>
-            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-              {t.stats.projectsLabel}
-            </dt>
-            <dd className="mt-1 text-2xl font-semibold">{t.stats.projectsValue}</dd>
-          </div>
-          <div>
-            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-              {t.stats.trafficLabel}
-            </dt>
-            <dd className="mt-1 text-2xl font-semibold">{t.stats.trafficValue}</dd>
-          </div>
-          <div>
-            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-              {t.stats.stackLabel}
-            </dt>
-            <dd className="mt-1 text-2xl font-semibold">{t.stats.stackValue}</dd>
-          </div>
+        </div>
+      </div>
+
+      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+        <dl className="grid grid-cols-1 border-y border-border sm:grid-cols-3">
+          {[
+            [t.stats.experienceValue, t.stats.experienceLabel],
+            [t.stats.projectsValue, t.stats.projectsLabel],
+            [t.stats.trafficValue, t.stats.trafficLabel],
+          ].map(([value, label], index) => (
+            <div
+              key={label}
+              className={`flex flex-col-reverse gap-1 py-7 ${
+                index > 0 ? 'border-t border-border sm:border-t-0 sm:border-l sm:pl-8' : ''
+              }`}
+            >
+              <dt className="text-sm text-muted-foreground">{label}</dt>
+              <dd className="text-3xl font-semibold tracking-tight tabular-nums sm:text-4xl">
+                {value}
+              </dd>
+            </div>
+          ))}
         </dl>
       </div>
     </section>

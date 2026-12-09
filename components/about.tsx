@@ -1,42 +1,29 @@
-import Image from 'next/image'
+import { Check } from 'lucide-react'
 import type { Translations } from '@/lib/i18n/translations'
 import { SectionHeading } from './section-heading'
 
 export function About({ t }: { t: Translations['about'] }) {
   return (
-    <section id="sobre" className="relative py-28">
-      <div className="mx-auto max-w-5xl px-6">
-        <SectionHeading index="01" label={t.headingLabel} title={t.headingTitle} />
+    <section id="sobre" className="py-20 md:py-28">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 md:grid-cols-12 md:gap-8">
+        <div className="md:col-span-4">
+          <SectionHeading title={t.headingTitle} className="md:sticky md:top-28" />
+        </div>
 
-        <div className="grid gap-10 lg:grid-cols-[220px_1fr] lg:items-start">
-          <div className="relative mx-auto h-44 w-44 lg:mx-0">
-            <div className="animate-spin-slow absolute inset-0 rounded-full bg-[conic-gradient(from_0deg,var(--primary),var(--secondary),var(--primary))] opacity-70 blur-md" />
-            <div className="glass absolute inset-1 overflow-hidden rounded-full">
-              <Image
-                src="https://avatars.githubusercontent.com/u/51093343?s=400&u=b78f0963c1b7045559d46f7b11ec83904c7d4e31&v=4"
-                alt="Mauricio Girardi"
-                fill
-                sizes="176px"
-                className="object-cover"
-              />
-            </div>
-          </div>
+        <div className="reveal md:col-span-8">
+          <p className="max-w-[60ch] text-xl leading-relaxed text-pretty text-muted-foreground sm:text-2xl sm:leading-relaxed">
+            {t.paragraph1}
+          </p>
+          <p className="mt-6 max-w-[65ch] leading-relaxed text-muted-foreground">{t.paragraph2}</p>
 
-          <div>
-            <p className="max-w-2xl text-base leading-7 text-muted-foreground">{t.paragraph1}</p>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
-              {t.paragraph2}
-            </p>
-
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-              {t.highlights.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-muted-foreground">
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
+          <ul className="mt-12 grid gap-x-8 gap-y-5 sm:grid-cols-2">
+            {t.highlights.map((item) => (
+              <li key={item} className="flex gap-3 text-sm leading-6 text-muted-foreground">
+                <Check aria-hidden className="mt-1 h-4 w-4 shrink-0 text-primary" strokeWidth={2} />
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
