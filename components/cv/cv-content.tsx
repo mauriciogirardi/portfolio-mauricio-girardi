@@ -33,7 +33,7 @@ export function CvContent({ t, language }: { t: Translations; language: Language
           <div className="flex items-center gap-3">
             <LanguageToggle label={t.languageToggle} language={language} />
             <ThemeToggle label={t.themeToggle} />
-            <PrintButton label={t.cv.printButton} />
+            <PrintButton label={t.cv.printButton} language={language} />
           </div>
         </div>
       </div>

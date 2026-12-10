@@ -283,7 +283,7 @@ const pt = {
   },
   cv: {
     backToPortfolio: 'Voltar ao portfólio',
-    printButton: 'Descarregar / Imprimir PDF',
+    printButton: 'Descarregar CV (PDF)',
     role: 'Desenvolvedor Front-End Sénior',
     location: 'Albergaria-a-Velha, Aveiro, Portugal',
     sections: {
@@ -677,7 +677,7 @@ const en: typeof pt = {
   },
   cv: {
     backToPortfolio: 'Back to portfolio',
-    printButton: 'Download / Print PDF',
+    printButton: 'Download CV (PDF)',
     role: 'Senior Front-End Developer',
     location: 'Aveiro, Portugal',
     sections: {
